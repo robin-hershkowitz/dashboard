@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Tap Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: stacked. Header with quick links, videos grouped by step with calls, then practice reminders. */
+:root{
+  --bg:#F4F1EC; --surface:#FFFFFF; --ink:#1F1A17; --muted:#6E655E; --line:#E4DED6;
+  --accent:#7A1F5C; --accent-soft:#F5E3EE; --chip:#F7F4F0; color-scheme:light;
+  --display:"Abril Fatface", Georgia, serif; --body:"Inter", system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.back{align-self:flex-start;font-weight:500;font-size:.9rem;text-decoration:none;color:var(--muted)}
+.back:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,5vw,3rem);line-height:1;margin:0}
+.sub{color:var(--muted);margin:6px 0 0}
+.quick{display:flex;gap:8px;flex-wrap:wrap}
+.qbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;font-size:.88rem}
+.qbtn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.qbtn:hover{border-color:var(--accent)}
+h2{font-size:1.05rem;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:.1em}
+.sec-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.tempo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.85rem}
+.tempo input[type=range]{width:140px;accent-color:var(--accent)}
+.tempo b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.grp{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:4px;margin:18px 0 10px}
+.grp:first-of-type{margin-top:0}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.vid{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:start}
+.thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .pl{position:absolute;inset:0;margin:auto;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.6);display:grid;place-items:center;transition:transform .15s}
+.thumb .pl::before{content:"";border-left:9px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:2px}
+.thumb:hover .pl{transform:scale(1.12);background:var(--accent)}
+.vid h3{margin:0;font-size:.95rem;font-weight:600;line-height:1.3}
+.vid h3 a{color:var(--ink);text-decoration:none}
+.vid h3 a:hover{text-decoration:underline}
+.vid .by{color:var(--muted);font-size:.82rem}
+.cues{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.cue{background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-weight:600;font-size:.82rem;transition:background .1s}
+.cue.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.vid .note{color:var(--muted);font-size:.78rem;margin-top:6px}
+.run{font:inherit;font-size:.8rem;font-weight:600;margin-top:8px;background:none;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 12px;cursor:pointer;min-height:30px}
+.run:hover,.run[aria-pressed="true"]{background:var(--accent);color:#fff}
+.notes{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px 24px}
+.notes b{display:block;font-size:.85rem}
+.notes span{color:var(--muted);font-size:.88rem}
+.hint{color:var(--muted);font-size:.8rem}
+@media (max-width:420px){.vid{grid-template-columns:88px minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.thumb .pl,.cue{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="https://robin-hershkowitz.github.io/dashboard/">← Dashboard</a>
+  <header>
+    <div>
+      <h1>Tap Board</h1>
+      <p class="sub">Step videos, the calls for each, and practice tools.</p>
+    </div>
+    <div class="quick">
+      <a class="qbtn primary" href="https://robin-hershkowitz.github.io/HIIT/tap-hiit-timer.html" target="_blank">Tap HIIT timer</a>
+      <a class="qbtn" href="https://drive.google.com/drive/folders/1Ziz5leG9fS0nT2oawrWiG5A5EGIq7QOk" target="_blank">Class videos folder</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="vh">
+    <div class="sec-head">
+      <h2 id="vh">Videos</h2>
+      <div class="tempo">
+        <label for="bpm">Call tempo</label>
+        <input type="range" id="bpm" min="40" max="140" step="2" value="72">
+        <b id="bpmVal">72 bpm</b>
+        <label><input type="checkbox" id="click" checked> Click</label>
+      </div>
+    </div>
+    <div id="vids"></div>
+    <p class="hint">Calls are the standard word-by-word versions. A video or teacher may phrase them differently.</p>
+  </section>
+
+  <section aria-labelledby="ph">
+    <div class="sec-head"><h2 id="ph">Practice reminders</h2></div>
+    <ul class="notes">
+      <li><b>Shuffle</b><span>Soft standing knee, small brush under the hip, land with full weight so the other foot is free.</span></li>
+      <li><b>Alternating shuffles</b><span>Stay inside a small hip-width square. Don't drift out to the side.</span></li>
+      <li><b>Left foot</b><span>Slow, precise reps. Use the right foot as the model for feel and sound.</span></li>
+      <li><b>Ball-heel jog</b><span>Weight moves on the ball. The heel drop confirms you're balanced.</span></li>
+      <li><b>At home</b><span>The plastic tiles are fine. Record on your phone to check that sounds are clean.</span></li>
+    </ul>
+  </section>
+</div>
+
+<script>
+{
+const TS=["shuffle","hop","step","flap","step"];
+const VIDEOS=[
+ {grp:"Time steps",id:"1xd5IjpNMK0",title:"How to Tap Dance: Single-Time Step",by:"mahalodotcom",c:TS},
+ {grp:"Time steps",id:"ayDxW68d-VQ",title:"How to Tap Dance: Double-Time Step",by:"mahalodotcom",c:["shuffle","hop","flap","flap","step"]},
+ {grp:"Time steps",id:"w6PZ623K6-0",title:"How to Tap Dance: Traveling Time Step",by:"mahalodotcom",c:["shuffle","step","shuffle","ball change","ball change","hop","step","shuffle","step"]},
+ {grp:"Time steps",id:"ulKy9m8tp_0",title:"How to Tap Dance #14: The Time Step",by:"Olivia's Tap Studio",c:TS,n:"Standard single time step calls"},
+ {grp:"Time steps",id:"n-2jvxx8lys",title:"Time Step Tutorial Exercise (short)",by:"Jenne Vermes",c:TS,n:"Standard single time step calls"},
+ {grp:"Other steps",id:"8ERVM9Uv6hk",title:"How to Tap Dance: Drawbacks",by:"mahalodotcom",c:["spank","heel","step"],n:"Double drawback: spank, heel, flap"},
+ {grp:"Other steps",id:"c6QGKoZvpvY",title:"How to Tap Dance: Double Maxi Ford",by:"mahalodotcom",c:["flap","shuffle","step","toe-tip"]},
+ {grp:"Other steps",id:"YGIIuOQ8blc",title:"How to Tap Dance: Shirley Temple",by:"mahalodotcom",c:["flap","heel","heel","spank","heel","toe-tip","heel"]},
+ {grp:"From class",id:"7TSlVaJ0KzI",title:"Tap sub: 11/23 and 11/30",by:"Alicia Nascembeni",c:[]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const groups=[...new Set(VIDEOS.map(v=>v.grp))];
+const box=document.getElementById("vids");
+box.innerHTML=groups.map(g=>`<div class="grp">${esc(g)}</div><div class="vids">${
+ VIDEOS.map((v,i)=>[v,i]).filter(([v])=>v.grp===g).map(([v,i])=>{const u="https://www.youtube.com/watch?v="+esc(v.id);
+ return `<article class="vid" id="v${i}">
+  <a class="thumb" href="${u}" target="_blank" aria-label="Watch ${esc(v.title)}"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span></a>
+  <div><h3><a href="${u}" target="_blank">${esc(v.title)}</a></h3><div class="by">${esc(v.by)}</div>
+  ${v.c.length?`<div class="cues">${v.c.map(c=>`<span class="cue">${esc(c)}</span>`).join("")}</div>`:""}
+  ${v.n?`<div class="note">${esc(v.n)}</div>`:""}
+  ${v.c.length?`<button type="button" class="run" data-i="${i}" aria-pressed="false">Run calls</button>`:""}</div></article>`}).join("")}</div>`).join("");
+
+const bpm=document.getElementById("bpm"),bpmVal=document.getElementById("bpmVal"),clk=document.getElementById("click");
+try{const s=localStorage.getItem("tapBpm");if(s)bpm.value=s}catch(e){}
+bpmVal.textContent=bpm.value+" bpm";
+bpm.addEventListener("input",()=>{bpmVal.textContent=bpm.value+" bpm";try{localStorage.setItem("tapBpm",bpm.value)}catch(e){}});
+
+let ac=null,timer=null,active=null;
+function tick(){if(!clk.checked)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+ const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=1500;g.gain.setValueAtTime(.25,ac.currentTime);
+ g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.05);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.06)}catch(e){}}
+function stop(){clearTimeout(timer);timer=null;if(active){active.btn.textContent="Run calls";active.btn.setAttribute("aria-pressed","false");active.chips.forEach(c=>c.classList.remove("on"));active=null}}
+function run(i,btn){
+ const chips=[...document.querySelectorAll(`#v${i} .cue`)];active={btn,chips};btn.textContent="Stop";btn.setAttribute("aria-pressed","true");
+ let k=0,loops=0;
+ const go=()=>{chips.forEach(c=>c.classList.remove("on"));
+  if(k>=chips.length){k=0;loops++;if(loops>=4){stop();return}}
+  chips[k].classList.add("on");tick();k++;timer=setTimeout(go,60000/bpm.value)};
+ go();
+}
+box.addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;
+ const same=active&&active.btn===b;stop();if(!same)run(+b.dataset.i,b)});
+}
+</script>
+</body>
+</html>

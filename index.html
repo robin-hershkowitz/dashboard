@@ -265,6 +265,8 @@
     font-size: 13px; font-weight: 600; color: var(--text);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
   }
+  a.mv-title { text-decoration: none; }
+  a.mv-title:hover { text-decoration: underline; }
   .mv-item.limited { opacity: 0.55; }
   .mv-tag {
     font-size: 10px; font-weight: 600; flex-shrink: 0;
@@ -1035,71 +1037,70 @@
     renderBC(laterBC, document.getElementById('bc-later-grid'));
   }
 
-  // Movie releases: hand-curated, refresh monthly.
+  // Movie releases: hand-curated, refresh monthly. Shows the next MV_HORIZON days.
+  // imdb: IMDb title id; entries without one link to an IMDb search for the title.
   // where: Wide (plays most AMCs), Limited (may skip local AMCs), Event (one-off screening), or a streaming service.
   // Release types from the-numbers.com release schedule.
   const MOVIES = [
-    { title: 'Ghost Soldier', date: '2026-11-11', where: 'Wide' },
-    { title: 'Ebenezer: A Christmas Carol', date: '2026-11-13', where: 'Wide' },
-    { title: 'How to Rob a Bank', date: '2026-11-13', where: 'Wide' },
-    { title: 'Victorian Psycho', date: '2026-11-13', where: 'Wide' },
-    { title: 'Paper Tiger', date: '2026-11-13', where: 'Limited' },
-    { title: 'Bitter Christmas', date: '2026-11-13', where: 'Limited' },
-    { title: 'Being Heumann', date: '2026-11-13', where: 'Apple TV' },
-    { title: 'Madden', date: '2026-11-18', where: 'Prime' },
-    { title: 'The Hunger Games: Sunrise on the Reaping', date: '2026-11-20', where: 'Wide' },
-    { title: 'I Play Rocky (goes wide)', date: '2026-11-20', where: 'Wide' },
-    { title: 'Paper Tiger (goes wide)', date: '2026-11-20', where: 'Wide' },
-    { title: 'The Host (re-release)', date: '2026-11-20', where: 'Limited' },
-    { title: 'Elsinore', date: '2026-11-20', where: 'Limited' },
-    { title: 'Josephine', date: '2026-11-20', where: 'Limited' },
-    { title: 'Minotaur', date: '2026-11-20', where: 'Limited' },
-    { title: 'Focker In-Law', date: '2026-11-25', where: 'Wide' },
-    { title: 'Hexed', date: '2026-11-25', where: 'Wide' },
-    { title: 'Hershey', date: '2026-11-25', where: 'Wide' },
-    { title: 'Bitter Christmas (goes wide)', date: '2026-11-25', where: 'Wide' },
-    { title: 'Club Kid (goes wide)', date: '2026-11-25', where: 'Wide' },
-    { title: 'The Further Mis-Adventures of Cliff Booth', date: '2026-11-25', where: 'Limited' },
-    { title: "Ava DuVernay's 14th", date: '2026-11-27', where: 'Netflix' },
-    { title: 'La Bola Negra', date: '2026-12-02', where: 'Netflix' },
-    { title: 'Fauzi', date: '2026-12-03', where: 'Wide' },
-    { title: 'Violent Night 2', date: '2026-12-04', where: 'Wide' },
-    { title: 'The Gallerist', date: '2026-12-04', where: 'Wide' },
+    { title: 'La Bola Negra', date: '2026-12-02', where: 'Netflix', imdb: 'tt35511966' },
+    { title: 'Violent Night 2', date: '2026-12-04', where: 'Wide', imdb: 'tt32432428' },
+    { title: 'The Gallerist', date: '2026-12-04', where: 'Wide', imdb: 'tt34382912' },
     { title: 'Flavia', date: '2026-12-04', where: 'Wide' },
-    { title: 'November 1963', date: '2026-12-04', where: 'Wide' },
-    { title: 'Behemoth!', date: '2026-12-04', where: 'Limited' },
-    { title: 'Above the Below', date: '2026-12-04', where: 'Limited' },
-    { title: 'Ray Gunn', date: '2026-12-04', where: 'Netflix' },
-    { title: 'The Odyssey', date: '2026-12-11', where: 'Wide' },
-    { title: 'Zero A.D.', date: '2026-12-11', where: 'Wide' },
+    { title: 'November 1963', date: '2026-12-04', where: 'Wide', imdb: 'tt9219630' },
+    { title: 'Behemoth!', date: '2026-12-04', where: 'Limited', imdb: 'tt36415529' },
+    { title: 'Above the Below', date: '2026-12-04', where: 'Limited', imdb: 'tt29634374' },
+    { title: 'Ray Gunn', date: '2026-12-04', where: 'Netflix', imdb: 'tt18270542' },
+    { title: 'Met Live in HD: Samson et Dalila', date: '2026-12-05', where: 'Event' },
+    { title: 'Romeo+Juliet (re-release)', date: '2026-12-05', where: 'Event', imdb: 'tt0117509' },
+    { title: 'The Maltese Falcon (re-release)', date: '2026-12-06', where: 'Event', imdb: 'tt0033870' },
+    { title: 'The Odyssey', date: '2026-12-11', where: 'Wide', imdb: 'tt33764258' },
+    { title: 'Project Hail Mary', date: '2026-12-11', where: 'Wide', imdb: 'tt12042730' },
+    { title: 'Zero A.D.', date: '2026-12-11', where: 'Wide', imdb: 'tt34491649' },
     { title: 'George Michael: The Faith Tour', date: '2026-12-11', where: 'Wide' },
-    { title: 'Elsinore (goes wide)', date: '2026-12-11', where: 'Wide' },
+    { title: 'Elsinore (goes wide)', date: '2026-12-11', where: 'Wide', imdb: 'tt37363222' },
     { title: 'The Debut', date: '2026-12-11', where: 'Limited' },
-    { title: 'Clarissa', date: '2026-12-11', where: 'Limited' },
-    { title: 'The Holiday (re-release)', date: '2026-12-11', where: 'Limited' },
+    { title: 'Clarissa', date: '2026-12-11', where: 'Limited', imdb: 'tt33335610' },
+    { title: 'The Holiday (re-release)', date: '2026-12-11', where: 'Limited', imdb: 'tt0457939' },
     { title: 'Ink', date: '2026-12-11', where: 'Netflix' },
-    { title: 'Moulin Rouge! (re-release)', date: '2026-12-12', where: 'Event' },
-    { title: 'Avengers: Doomsday', date: '2026-12-18', where: 'Wide' },
-    { title: 'Dune: Part Three', date: '2026-12-18', where: 'Wide' },
-    { title: "It's a Wonderful Life (re-release)", date: '2026-12-18', where: 'Limited' },
-    { title: 'The Angry Birds Movie 3', date: '2026-12-23', where: 'Wide' },
-    { title: 'The Further Mis-Adventures of Cliff Booth', date: '2026-12-23', where: 'Netflix' },
-    { title: 'Werwulf', date: '2026-12-25', where: 'Wide' },
-    { title: 'Jumanji: Open World', date: '2026-12-25', where: 'Wide' },
+    { title: 'Moulin Rouge! (re-release)', date: '2026-12-12', where: 'Event', imdb: 'tt0203009' },
+    { title: "Andre Rieu's 2026 Christmas Concert", date: '2026-12-13', where: 'Event' },
+    { title: 'Avengers: Doomsday', date: '2026-12-18', where: 'Wide', imdb: 'tt21357150' },
+    { title: 'Dune: Part Three', date: '2026-12-18', where: 'Wide', imdb: 'tt31378509' },
+    { title: "It's a Wonderful Life (re-release)", date: '2026-12-18', where: 'Limited', imdb: 'tt0038650' },
+    { title: 'The Angry Birds Movie 3', date: '2026-12-23', where: 'Wide', imdb: 'tt32557122' },
+    { title: 'The Further Mis-Adventures of Cliff Booth', date: '2026-12-23', where: 'Netflix', imdb: 'tt36408401' },
+    { title: 'Werwulf', date: '2026-12-25', where: 'Wide', imdb: 'tt35514120' },
+    { title: 'Jumanji: Open World', date: '2026-12-25', where: 'Wide', imdb: 'tt26735127' },
     { title: 'Mr. Irrelevant', date: '2026-12-25', where: 'Wide' },
     { title: 'Artificial', date: '2026-12-25', where: 'Wide' },
+    { title: 'The Debut (goes wide)', date: '2026-12-25', where: 'Wide' },
+    { title: 'Look Back', date: '2026-12-30', where: 'Limited', imdb: 'tt31711040' },
     { title: 'Pendulum', date: '2027-01-01', where: 'Wide' },
     { title: 'Cloud Girl', date: '2027-01-08', where: 'Wide' },
-    { title: 'Everybody Digs Bill Evans', date: '2027-01-08', where: 'Limited' },
-    { title: 'The Beekeeper 2', date: '2027-01-15', where: 'Wide' },
-    { title: 'Children of Blood and Bone', date: '2027-01-15', where: 'Wide' },
-    { title: 'Fing!', date: '2027-01-15', where: 'Wide' },
+    { title: 'Everybody Digs Bill Evans', date: '2027-01-08', where: 'Limited', imdb: 'tt34347792' },
+    { title: 'The Liberation', date: '2027-01-08', where: 'Limited' },
+    { title: 'The Beekeeper 2', date: '2027-01-15', where: 'Wide', imdb: 'tt35935357' },
+    { title: 'Bunker', date: '2027-01-15', where: 'Wide' },
+    { title: 'Children of Blood and Bone', date: '2027-01-15', where: 'Wide', imdb: 'tt6779038' },
+    { title: 'Fing!', date: '2027-01-15', where: 'Wide', imdb: 'tt31888498' },
     { title: 'River', date: '2027-01-15', where: 'Wide' },
+    { title: 'Tangles', date: '2027-01-15', where: 'Limited', imdb: 'tt22183852' },
+    { title: 'The Take', date: '2027-01-15', where: 'Netflix' },
+    { title: 'Madoka Magica: Walpurgisnacht Rising', date: '2027-01-16', where: 'Event', imdb: 'tt14521412' },
+    { title: 'Air Bud Returns', date: '2027-01-22', where: 'Wide' },
+    { title: 'Animal Friends', date: '2027-01-22', where: 'Wide', imdb: 'tt16911616' },
+    { title: 'Lords of War', date: '2027-01-22', where: 'Wide' },
+    { title: 'The Third Parent', date: '2027-01-22', where: 'Wide', imdb: 'tt8702454' },
+    { title: 'Tangles (goes wide)', date: '2027-01-22', where: 'Wide', imdb: 'tt22183852' },
   ];
+  const MV_HORIZON = 60;
+  const mvLink = m => m.imdb
+    ? `https://www.imdb.com/title/${m.imdb}/`
+    : `https://www.imdb.com/find/?s=tt&q=${encodeURIComponent(m.title.replace(/\s*\((re-release|goes wide)\)$/, ''))}`;
   const MV_TAG_COLORS = { 'Wide': '#a78bfa', 'Limited': '#9ca3af', 'Event': '#fbbf24', 'Netflix': '#f87171', 'Prime': '#38bdf8', 'Apple TV': '#cbd5e1' };
 
   const mvList = MOVIES
-    .filter(m => { const d = daysUntil(m.date); return d >= 0 && d <= HORIZON; })
+    .filter(m => { const d = daysUntil(m.date); return d >= 0 && d <= MV_HORIZON; })
     .sort((a, b) => a.date.localeCompare(b.date));
   const mvCard = document.getElementById('movies-card');
   if (mvList.length === 0) {
@@ -1111,7 +1112,7 @@
       el.className = 'mv-item' + (m.where === 'Limited' ? ' limited' : '');
       el.innerHTML = `
         <span class="mv-date">${daysUntil(m.date) === 0 ? 'Today' : new Date(m.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}</span>
-        <span class="mv-title" title="${m.title.replace(/"/g, '&quot;')}">${m.title}</span>
+        <a class="mv-title" href="${mvLink(m)}" target="_blank" rel="noopener" title="${m.title.replace(/"/g, '&quot;')}">${m.title}</a>
         <span class="mv-tag" style="--tag-c:${MV_TAG_COLORS[m.where] || '#a78bfa'}">${m.where}</span>
       `;
       mvGrid.appendChild(el);

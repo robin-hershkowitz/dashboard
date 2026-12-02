@@ -188,6 +188,12 @@ footer{color:var(--muted);font-size:.8rem}
         <a href="https://astrorosesspiritualshoppe.as.me/schedule/3b8f5349/?categories%5b%5d=Line%20Dancing" target="_blank" rel="noopener">Book a spot</a>
       </div>
       <div class="org">
+        <h3>Julie Kaufmann Dancin'</h3>
+        <p>Sunday drop-in line dancing in Arlington. Julie also teaches a 9-week Wednesday country line dance course through Arlington Community Ed (fall session started Sep 23; check for the next one), plus Monday daytime classes for ages 60+ at senior centers in Everett, Medford and Arlington.</p>
+        <span class="price">$10 suggested donation on Sundays · 781-306-0642</span>
+        <a href="https://jkdance.com/class-details/" target="_blank" rel="noopener">Class details</a>
+      </div>
+      <div class="org">
         <h3>Blackout Country</h3>
         <p>Country partner dancing in Boston and New England. Nothing on their calendar right now; follow for new dates.</p>
         <span class="price">Eventbrite · 77 past events</span>
@@ -234,6 +240,7 @@ const EVENTS=[
  {name:"Rascals (Fri)",where:"70 James St, Worcester",region:"worcester",kind:"weekly",dow:5,time:"7:30 PM",lessons:"Beginner to intermediate, 7:30 to 9, then open dancing",tags:["$10","21+"],org:"Rascals",src:"https://rascalsworcester.com/line-dancing/"},
  {name:"Rascals Saturday Party",where:"70 James St, Worcester",region:"worcester",kind:"date",date:"2026-11-28",time:"7:00 PM",lessons:"Line dance party",tags:["$10","21+"],org:"Rascals",src:"https://rascalsworcester.com/events/saturday-night-line-dance-party-nov-2026/"},
  {name:"Belmont Rec: Beginner Line Dancing",where:"Beech Street Center, Belmont",region:"suburbs",kind:"date",date:"2027-01-21",time:"5:00 PM",lessons:"9 Thursdays, Jan 21 to Mar 18, with Paul Hughes",tags:["You're registered","$115"],org:"Belmont Recreation",src:"https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30285",mine:true},
+ {name:"Arlington Sunday Line Dancing",where:"Calvary Church, 300 Mass Ave, Arlington",region:"suburbs",kind:"weekly",dow:0,time:"6:30 PM",lessons:"Beginner dances 6:30, improver dances 7:30",tags:["$10 suggested donation","Cash or Venmo","Drop-in"],org:"Julie Kaufmann Dancin'",src:"https://jkdance.com/class-details/"},
  {name:"Needham Rec: Line Dancing",where:"Rosemary Recreation Complex, Needham",region:"suburbs",kind:"date",date:"2027-01-20",time:"7:00 PM",lessons:"8 Wednesdays from Jan 20, with Paul Hughes",tags:["Not registered","$120"],org:"Needham Park & Rec",src:"https://www.rec.us/sections/072cc91b-db2a-42d2-85fc-ce9270f2e44d"},
 ];
 const RLABEL={boston:"Boston & Cambridge",suburbs:"Suburbs",worcester:"Worcester",north:"North Shore",west:"Western MA / CT"};
@@ -280,6 +287,7 @@ const DETAILS={
  "Rascals Saturday Party":{addr:"70 James St, Worcester, MA 01603",hours:"Doors 7 PM",age:"21+",cover:"$10 at the door",format:"Line dance party",page:"https://rascalsworcester.com/events/saturday-night-line-dance-party-nov-2026/"},
  "Belmont Rec: Beginner Line Dancing":{addr:"Beech Street Center, 266 Beech St, Belmont, MA 02478",hours:"Thursdays 5 to 6 PM, Jan 21 to Mar 18 (9 sessions)",age:"18+",cover:"$115 (you're registered)",format:"Beginner class with Paul Hughes, no partner needed",about:"Multi Room Lg. Questions: recreation@belmont-ma.gov, 617-993-2760.",page:"https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30285"},
  "Needham Rec: Line Dancing":{addr:"Rosemary Recreation Complex, 178 Rosemary St, Needham, MA 02492",hours:"Wednesdays 7 to 8 PM, from Jan 20 (8 sessions, no class Feb 17)",cover:"$120 (not registered; 13 spots left as of Nov 11)",format:"Class with Paul Hughes",about:"Confirmed dates Jan 20, Jan 27, Feb 3, Feb 10, Feb 24. The last three are estimated.",page:"https://www.rec.us/sections/072cc91b-db2a-42d2-85fc-ce9270f2e44d"},
+ "Arlington Sunday Line Dancing":{addr:"Calvary Church, 300 Massachusetts Ave, Arlington, MA",hours:"Beginner dances from 6:30 PM, improver dances from 7:30 PM",cover:"$10 suggested donation, cash or Venmo",format:"Drop-in class with Julie Kaufmann. She reviews most dances and takes requests.",about:"Held in the church's Fellowship Hall. Use the doors on Linwood Street.",page:"https://jkdance.com/class-details/"},
  "Swampscott Northshore Line Dancing":{addr:"40 Monument Ave, Swampscott, MA 01907",hours:"3 to 5 PM",cover:"$15, book online (50 spots)",format:"2-hour session",about:"Held at the First Church in Swampscott Congregational, booked through Astro Rose's Spiritual Shoppe.",page:"https://astrorosesspiritualshoppe.as.me/schedule/3b8f5349/?categories%5b%5d=Line%20Dancing"},
 };
 function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}

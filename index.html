@@ -274,6 +274,26 @@
     color: var(--tag-c, #a78bfa); border: 1px solid var(--tag-c, #a78bfa);
   }
 
+  /* Book releases (recent + upcoming), refreshed weekly */
+  .bk-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border);
+    border-left: 5px solid #c2750a;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-top: 24px;
+  }
+  .bk-sub { font-size: 11px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 8px 0 6px; }
+  .bk-grid { columns: 2 320px; column-gap: 22px; }
+  .bk-item { break-inside: avoid; margin-bottom: 9px; }
+  .bk-row { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+  .bk-date { font-size: 11px; color: var(--text-secondary); width: 42px; flex-shrink: 0; }
+  .bk-title { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  a.bk-title:hover { text-decoration: underline; }
+  .bk-author { font-weight: 400; color: var(--text-secondary); }
+  .bk-tag { font-size: 10px; font-weight: 600; flex-shrink: 0; padding: 1px 6px; border-radius: 999px; color: var(--tag-c, #c2750a); border: 1px solid var(--tag-c, #c2750a); }
+  .bk-desc { font-size: 12px; color: var(--text-secondary); margin: 2px 0 0 50px; line-height: 1.35; }
+
   /* Embedded calendar: invert the frame to force a dark agenda */
   .cal-frame {
     border: 0;
@@ -656,7 +676,8 @@
     <div class="tile" style="--card-color:#c2750a;" onclick="openModal('reading')"><div class="tile-header"><i class="ti ti-book"></i><span class="swatch"></span><h2>Reading</h2></div></div>
     <div class="tile" style="--card-color:#0d9488;" onclick="openModal('writing')"><div class="tile-header"><i class="ti ti-pencil"></i><span class="swatch"></span><h2>Writing</h2></div></div>
     <div class="tile" style="--card-color:#db2777;" onclick="openModal('podcasts')"><div class="tile-header"><i class="ti ti-microphone-2"></i><span class="swatch"></span><h2>Podcasts</h2></div></div>
-    <div class="tile" style="--card-color:#c2750a;" onclick="openModal('bookstores')"><div class="tile-header"><i class="ti ti-book"></i><span class="swatch"></span><h2>Bookstores</h2></div></div>
+    <div class="tile" style="--card-color:#c2750a;" onclick="openModal('bookstores')"><div class="tile-header"><i class="ti ti-book"></i><span class="swatch"></span><h2>Bookstores and libraries</h2></div></div>
+    <div class="tile" style="--card-color:#0891b2;" onclick="openModal('classes')"><div class="tile-header"><i class="ti ti-school"></i><span class="swatch"></span><h2>Classes</h2></div></div>
     <div class="tile" style="--card-color:#7c3aed;" onclick="openModal('qt')"><div class="tile-header"><i class="ti ti-books"></i><span class="swatch"></span><h2>QT library</h2></div></div>
     <div class="tile" style="--card-color:#ef4444;" onclick="openModal('home')"><div class="tile-header"><i class="ti ti-home"></i><span class="swatch"></span><h2>Home admin</h2></div></div>
     <div class="tile" style="--card-color:#e0407a;" onclick="openModal('derby')"><div class="tile-header"><i class="ti ti-shirt-sport"></i><span class="swatch"></span><h2>Roller derby</h2></div></div>
@@ -760,7 +781,7 @@
 
     <div class="modal" id="modal-bookstores" style="--card-color:#c2750a;" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeModal()">&#x00D7;</button>
-      <h2><i class="ti ti-book"></i> Bookstores</h2>
+      <h2><i class="ti ti-book"></i> Bookstores and libraries</h2>
       <ul class="links">
         <li><a href="https://portersquarebooks.com/porter-square-books-book-clubs" target="_blank"><i class="ti ti-books link-icon"></i>Porter Square book clubs<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://purplecouchbookshop.com/events-calendar-2/" target="_blank"><i class="ti ti-books link-icon"></i>Purple Couch Events<i class="ti ti-external-link ext"></i></a></li>
@@ -769,6 +790,18 @@
         <li><a href="https://anunlikelystory.indiecommerce.com/events" target="_blank"><i class="ti ti-books link-icon"></i>Unlikely Story Events<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://wellesleybooks.com/upcoming-events" target="_blank"><i class="ti ti-books link-icon"></i>Wellesley Books Events<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://brooklinebooksmith.com/upcoming-author-events" target="_blank"><i class="ti ti-books link-icon"></i>Brookline Booksmith Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.concordbookshop.com/events" target="_blank"><i class="ti ti-books link-icon"></i>Concord Bookshop Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.newtonvillebooks.com/events" target="_blank"><i class="ti ti-books link-icon"></i>Newtonville Books Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.silverunicornbooks.com/events" target="_blank"><i class="ti ti-books link-icon"></i>Silver Unicorn Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://allevents.in/org/athina-books/27677641" target="_blank"><i class="ti ti-books link-icon"></i>Athina Books Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://morseinstitute.assabetinteractive.com/calendar" target="_blank"><i class="ti ti-building-bank link-icon"></i>Morse Institute Library (Natick) Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://needhamma.assabetinteractive.com/calendar" target="_blank"><i class="ti ti-building-bank link-icon"></i>Needham Library Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://hopkintonlibrary.assabetinteractive.com/calendar" target="_blank"><i class="ti ti-building-bank link-icon"></i>Hopkinton Library Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://westborough.assabetinteractive.com/calendar" target="_blank"><i class="ti ti-building-bank link-icon"></i>Westborough Library Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://goodnowlibrary.assabetinteractive.com/calendar" target="_blank"><i class="ti ti-building-bank link-icon"></i>Goodnow Library (Sudbury) Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://medfieldpubliclibrary.assabetinteractive.com/calendar" target="_blank"><i class="ti ti-building-bank link-icon"></i>Medfield Library Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://framinghamlibrary.org/events-calendar/" target="_blank"><i class="ti ti-building-bank link-icon"></i>Framingham Library Events<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://wellesleyfreelibrary.libcal.com/" target="_blank"><i class="ti ti-building-bank link-icon"></i>Wellesley Free Library Events<i class="ti ti-external-link ext"></i></a></li>
       </ul>
     </div>
 
@@ -809,6 +842,7 @@
       <ul class="links">
         <li><a href="https://feedly.com/i/collection/content/user/a497de88-d916-4546-8197-8747402e53a6/category/global.all" target="_blank"><i class="ti ti-rss link-icon"></i>Feedly<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://www.reddit.com/user/exact_negotiation_96/m/robins_feed/" target="_blank"><i class="ti ti-brand-reddit link-icon"></i>Robin's Reddit feed<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://nymag.com/" target="_blank"><i class="ti ti-news link-icon"></i>New York Magazine<i class="ti ti-external-link ext"></i></a></li>
       </ul>
     </div>
 
@@ -830,6 +864,34 @@
       </ul>
     </div>
 
+    <div class="modal" id="modal-classes" style="--card-color:#0891b2;" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">&#x00D7;</button>
+      <h2><i class="ti ti-school"></i> Classes</h2>
+      <ul class="links">
+        <li><a href="https://www.boston.gov/BCYF-Registration" target="_blank"><i class="ti ti-school link-icon"></i>Allston / Boston (BCYF)<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://boston.gov/community-centers/bcyf-jacksonmann" target="_blank"><i class="ti ti-school link-icon"></i>Jackson Mann (Allston)<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://arlingtonma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Arlington Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://ashlandma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Ashland Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://doverrec.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Dover Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://framinghamma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Framingham Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://holliston.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Holliston Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://hopkintonma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Hopkinton Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://medfieldma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Medfield Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://medwayma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Medway Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://millisrecreation.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Millis Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://register.communitypass.net/natick" target="_blank"><i class="ti ti-school link-icon"></i>Natick Community Services<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://needhamprograms.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Needham Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://newtonma.gov/government/seniors/programs" target="_blank"><i class="ti ti-school link-icon"></i>Newton Cooper Center<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.myactivecenter.com" target="_blank"><i class="ti ti-school link-icon"></i>Cooper Center sign-up (MyActiveCenter)<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://sherbornma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Sherborn Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://southborough.recdesk.com" target="_blank"><i class="ti ti-school link-icon"></i>Southborough Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://sudburyma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Sudbury Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://waylandrec.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Wayland Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://wellesleyrec.org" target="_blank"><i class="ti ti-school link-icon"></i>Wellesley Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://westboroma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Westborough Rec<i class="ti ti-external-link ext"></i></a></li>
+      </ul>
+    </div>
+
     <div class="modal" id="modal-capitalism" style="--card-color:#f59e0b;" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeModal()">&#x00D7;</button>
       <h2><i class="ti ti-shopping-bag"></i> Capitalism</h2>
@@ -845,6 +907,11 @@
         <li><a href="https://www.outdoorvoices.com/" target="_blank"><i class="ti ti-stretching link-icon"></i>Outdoor Voices<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://girlfriend.com/" target="_blank"><i class="ti ti-stretching link-icon"></i>Girlfriend Collective<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://www.freepeople.com/" target="_blank"><i class="ti ti-hanger link-icon"></i>Free People<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.loft.com/" target="_blank"><i class="ti ti-hanger link-icon"></i>LOFT<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.jcrew.com/" target="_blank"><i class="ti ti-hanger link-icon"></i>J.Crew<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.jjill.com/" target="_blank"><i class="ti ti-hanger link-icon"></i>J.Jill<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.vinted.com/" target="_blank"><i class="ti ti-hanger link-icon"></i>Vinted<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://aveclesfilles.com/" target="_blank"><i class="ti ti-hanger link-icon"></i>Avec Les Filles<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://www.amazon.com/" target="_blank"><i class="ti ti-brand-amazon link-icon"></i>Amazon<i class="ti ti-external-link ext"></i></a></li>
       </ul>
     </div>
@@ -867,6 +934,14 @@
   <div class="bc-later-card" id="bookclub-later">
     <div class="bc-header">Further out</div>
     <div class="bc-grid" id="bc-later-grid"></div>
+  </div>
+
+  <div class="bk-card" id="books-card">
+    <div class="bc-header">Book releases</div>
+    <div class="bk-sub" id="bk-recent-h">Out recently</div>
+    <div class="bk-grid" id="bk-recent"></div>
+    <div class="bk-sub" id="bk-up-h">Coming up</div>
+    <div class="bk-grid" id="bk-up"></div>
   </div>
 
   <div class="mv-card" id="movies-card">
@@ -946,10 +1021,6 @@
   }
 
   const BOOKCLUBS = [
-    { label: "Boston Bookclub", book: "Piranesi", date: "2026-12-07", color: "#0ea5e9", read: true, time: "6:30 PM", place: "Boston Public Library", address: "700 Boylston St, Boston, MA 02116", note: "No longer on your calendar. Check before going.", links: [["My book clubs (Bookclubs)", "https://bookclubs.com/clubs"]] },
-    { label: "Porter Square Classics", book: "Lonesome Dove Parts II & III", date: "2026-12-07", color: "#2563eb", time: "7:00 PM", place: "Porter Square Books", address: "25 White St, Cambridge, MA 02140", note: "No longer on your calendar. Check before going.", links: [["Porter Square events", "https://portersquarebooks.com/events/calendar"]] },
-    { label: "Ten Trees Literary", book: "May We Feed the King", date: "2026-12-08", color: "#6c5ce7", time: "7:00 PM", place: "Ten Trees Books", address: "29 Main St, Natick, MA 01760", note: "No longer on your calendar. Check before going.", links: [["RSVP on Eventbrite", "https://www.eventbrite.com/e/literary-book-club-ten-trees-books-tickets-2003986989030"]] },
-    { label: "Framingham Library Sci-Fi", book: "Children of Men", date: "2026-12-09", color: "#0891b2", time: "7:00 PM", place: "Framingham Library, Main (Costin Room)", address: "49 Lexington St, Framingham, MA 01702", note: "No registration needed.", links: [["Library calendar", "https://framinghamlibrary.assabetinteractive.com/calendar"]] },
     { label: "Culture Study", book: "I Capture the Castle", date: "2026-12-13", color: "#e0407a", time: "11:30 AM", place: "Watertown Free Public Library", address: "123 Main St, Watertown, MA 02472", note: "No longer on your calendar. Check before going.", links: [["WhatsApp", "https://web.whatsapp.com/"]] },
     { label: "McAuliffe Book Discussion", book: "The House in the Cerulean Sea", date: "2026-12-15", color: "#65a30d", read: true, time: "7:00 PM (estimated)", place: "Framingham Library, McAuliffe Branch", address: "746 Water St, Framingham, MA 01701", note: "No longer on your calendar. Check before going.", links: [["Library calendar", "https://framinghamlibrary.org/calendar"]] },
     { label: "Hot Takes (Framingham Lib)", book: "A Touch of Darkness", date: "2026-12-16", color: "#ea580c", time: "6:00 PM (estimated)", place: "Framingham Library, Main", address: "49 Lexington St, Framingham, MA 01702", note: "No longer on your calendar. Check before going.", links: [["Library calendar", "https://framinghamlibrary.org/calendar"]] },
@@ -1039,32 +1110,71 @@
     renderBC(laterBC, document.getElementById('bc-later-grid'));
   }
 
+  // Book releases: refreshed weekly (Sunday) by the book releases scheduled task.
+  // Shows releases from BK_PAST days ago through BK_HORIZON days ahead.
+  // { title, author, date: 'YYYY-MM-DD', genre, desc, url } ; url = publisher/book page or the list it was found on.
+  const BOOKS = [
+    { title: 'Possession Island', author: 'Sarah McCarry', date: '2026-12-01', genre: 'Horror', desc: 'Queer gothic thriller: two estranged women dig into a friend\'s murder on a remote Pacific Northwest island.', url: 'https://bookriot.com/new-horror-book-releases-for-december-2026/' },
+    { title: 'Motherfucking Sharks', author: 'Brian Allen Carr', date: '2026-12-01', genre: 'Horror', desc: 'Chaotic comic horror: a small town shrugs off a stranger\'s warning about killer sharks.', url: 'https://bookriot.com/new-horror-book-releases-for-december-2026/' },
+    { title: 'Exhumation', author: 'Nicholas Binge', date: '2026-12-01', genre: 'Thriller', desc: 'Dark thriller from the author of Ascension.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Barbarian\'s Choice', author: 'Ruby Dixon', date: '2026-12-01', genre: 'Romance', desc: 'New sci-fi alien romance from the Ice Planet Barbarians author.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Queens of an Alien Sun', author: 'Peter F. Hamilton', date: '2026-12-01', genre: 'Sci-Fi', desc: 'New space-set science fiction from Peter F. Hamilton.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'The Best Journey in the World', author: 'Kim Stanley Robinson', date: '2026-12-01', genre: 'Nonfiction', desc: 'Robinson on Antarctica and the people who have gone there (Little, Brown).', url: 'https://lithub.com/lit-hubs-most-anticipated-books-of-2026-part-two/6/' },
+    { title: 'Primeval and Other Times', author: 'Olga Tokarczuk', date: '2026-12-01', genre: 'Literary', desc: 'New edition of the Nobel laureate\'s early village-as-cosmos novel.', url: 'https://www.bustle.com/entertainment/best-new-books-december-2026' },
+    { title: 'Fabrications', author: 'Zachary Mason', date: '2026-12-01', genre: 'Literary', desc: 'New novel from the author of The Lost Books of the Odyssey (Grove).', url: 'https://www.bookbrowse.com/coming_soon?view=month&xdate=1' },
+    { title: 'The Fires of December', author: 'Brandon Sanderson', date: '2026-12-08', genre: 'Fantasy', desc: 'Standalone Cosmere novel: a priestess tries to warn a royal court about a coming plague.', url: 'https://bookriot.com/new-book-releases-december-8-2026/' },
+    { title: 'Vampire Menstrual Syndrome', author: 'S.C. Hunter', date: '2026-12-08', genre: 'Horror', desc: 'Horror-comedy: a woman wakes up buried with no memory, new powers, and a thirst for blood.', url: 'https://bookriot.com/new-book-releases-december-8-2026/' },
+    { title: 'All Things Hidden', author: 'Sherrilyn Kenyon', date: '2026-12-08', genre: 'Horror', desc: 'Horror novel from the Dark-Hunter author.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Sister Svangerd and the Chosen One', author: 'K.J. Parker', date: '2026-12-08', genre: 'Fantasy', desc: 'New fantasy from K.J. Parker, known for dry, cynical, morally gray storytelling.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'And I Am the Arrow', author: 'Pia Ghosh-Roy', date: '2026-12-08', genre: 'Literary', desc: 'Family drama in 1940s Calcutta: a grandmother\'s coma brings old secrets out.', url: 'https://bookriot.com/new-book-releases-december-8-2026/' },
+    { title: 'Don\'t Breathe', author: 'Harry Turtledove', date: '2026-12-22', genre: 'Sci-Fi', desc: 'Science fiction with a horror bent from Harry Turtledove.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Ravenous', author: 'Mark D. Freeman', date: '2026-12-29', genre: 'Horror', desc: 'Creature horror: a snowstorm traps a Manitoba town with starving polar bears.', url: 'https://bookriot.com/new-horror-book-releases-for-december-2026/' },
+    { title: 'The Butcher of Nazareth', author: 'David Scott Hay', date: '2026-12-29', genre: 'Horror', desc: 'Horror novel; listed in io9\'s December SFF and horror roundup.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'The Divine', author: 'Harper L. Woods', date: '2026-12-29', genre: 'Fantasy', desc: 'Dark romantasy from Harper L. Woods.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'A Court of Forgotten Melody', author: 'Sarah J. Maas', date: '2027-01-12', genre: 'Fantasy', desc: 'New Maas fantasy romance; January\'s most-shelved book on Goodreads.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'The Stars Look Like Home', author: 'TJ Klune', date: '2027-01-12', genre: 'Fantasy', desc: 'A dog sure of his own immortality learns otherwise.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'In One Brief Moment All Eternity', author: 'Elif Shafak', date: '2027-01-12', genre: 'Literary', desc: 'Emma Bovary wrests the pen from Flaubert.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'Black Gold', author: 'Nicole Dennis-Benn', date: '2027-01-12', genre: 'Literary', desc: 'A young woman longs to leave her Maroon community\'s coffee farms in Jamaica\'s Blue Mountains.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'Gentleman Bastard #4 (date unconfirmed)', author: 'Scott Lynch', date: '2027-01-13', genre: 'Fantasy', desc: 'Long-delayed next book in the Locke Lamora series; treat the date with suspicion.', url: 'https://www.risingshadow.net/searchlist/fantasy/2027' },
+    { title: 'Emily Wilde\'s History of Dark Faerie', author: 'Heather Fawcett', date: '2027-01-19', genre: 'Fantasy', desc: 'Next Emily Wilde dark-academia faerie fantasy (exact January date unconfirmed).', url: 'https://www.bookishelf.com/published/2027/january/' },
+    { title: 'Otter Music', author: 'Karen Joy Fowler', date: '2027-02-23', genre: 'Literary', desc: 'Short novel (144 pp.) from the author of We Are All Completely Beside Ourselves.', url: 'https://www.bookbrowse.com/blogs/editor/index.cfm/2026/11/10/Our-Most-Anticipated-Books-for-2027' },
+    { title: 'Backstitch', author: 'Idrissa Simmonds-Nastili', date: '2027-02-23', genre: 'Literary', desc: 'Buzzy debut built on layered family history (Flatiron).', url: 'https://www.bookbrowse.com/blogs/editor/index.cfm/2026/11/10/Our-Most-Anticipated-Books-for-2027' },
+  ];
+  const BK_PAST = 21, BK_HORIZON = 75;
+  const BK_TAG_COLORS = { 'Horror': '#f87171', 'Fantasy': '#a78bfa', 'Sci-Fi': '#38bdf8', 'Literary': '#fbbf24', 'Romance': '#f472b6', 'Thriller': '#fb923c', 'Nonfiction': '#9ca3af' };
+  const bkEsc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const bkSorted = BOOKS.filter(b => { const d = daysUntil(b.date); return d >= -BK_PAST && d <= BK_HORIZON; })
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const bkRecent = bkSorted.filter(b => daysUntil(b.date) <= 0);
+  const bkUp = bkSorted.filter(b => daysUntil(b.date) > 0);
+  const bkRender = (list, grid, head) => {
+    const g = document.getElementById(grid), h = document.getElementById(head);
+    if (!list.length) { g.style.display = 'none'; h.style.display = 'none'; return; }
+    list.forEach(b => {
+      const el = document.createElement('div');
+      el.className = 'bk-item';
+      el.innerHTML = `
+        <div class="bk-row">
+          <span class="bk-date">${daysUntil(b.date) === 0 ? 'Today' : new Date(b.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}</span>
+          <a class="bk-title" href="${bkEsc(b.url)}" target="_blank" rel="noopener" title="${bkEsc(b.title + ' by ' + b.author)}">${bkEsc(b.title)} <span class="bk-author">by ${bkEsc(b.author)}</span></a>
+          <span class="bk-tag" style="--tag-c:${BK_TAG_COLORS[b.genre] || '#c2750a'}">${bkEsc(b.genre)}</span>
+        </div>
+        <div class="bk-desc">${bkEsc(b.desc)}</div>`;
+      g.appendChild(el);
+    });
+  };
+  if (!bkSorted.length) {
+    document.getElementById('books-card').style.display = 'none';
+  } else {
+    bkRender(bkRecent, 'bk-recent', 'bk-recent-h');
+    bkRender(bkUp, 'bk-up', 'bk-up-h');
+  }
+
   // Movie releases: hand-curated, refresh monthly. Shows the next MV_HORIZON days.
   // imdb: IMDb title id; entries without one link to an IMDb search for the title.
   // where: Wide (plays most AMCs), Limited (may skip local AMCs), Event (one-off screening), or a streaming service.
   // Release types from the-numbers.com release schedule.
   const MOVIES = [
-    { title: 'La Bola Negra', date: '2026-12-02', where: 'Netflix', imdb: 'tt35511966' },
-    { title: 'Violent Night 2', date: '2026-12-04', where: 'Wide', imdb: 'tt32432428' },
-    { title: 'The Gallerist', date: '2026-12-04', where: 'Wide', imdb: 'tt34382912' },
-    { title: 'Flavia', date: '2026-12-04', where: 'Wide' },
-    { title: 'November 1963', date: '2026-12-04', where: 'Wide', imdb: 'tt9219630' },
-    { title: 'Behemoth!', date: '2026-12-04', where: 'Limited', imdb: 'tt36415529' },
-    { title: 'Above the Below', date: '2026-12-04', where: 'Limited', imdb: 'tt29634374' },
-    { title: 'Ray Gunn', date: '2026-12-04', where: 'Netflix', imdb: 'tt18270542' },
-    { title: 'Met Live in HD: Samson et Dalila', date: '2026-12-05', where: 'Event' },
-    { title: 'Romeo+Juliet (re-release)', date: '2026-12-05', where: 'Event', imdb: 'tt0117509' },
-    { title: 'The Maltese Falcon (re-release)', date: '2026-12-06', where: 'Event', imdb: 'tt0033870' },
-    { title: 'The Odyssey', date: '2026-12-11', where: 'Wide', imdb: 'tt33764258' },
-    { title: 'Project Hail Mary', date: '2026-12-11', where: 'Wide', imdb: 'tt12042730' },
-    { title: 'Zero A.D.', date: '2026-12-11', where: 'Wide', imdb: 'tt34491649' },
-    { title: 'George Michael: The Faith Tour', date: '2026-12-11', where: 'Wide' },
-    { title: 'Elsinore (goes wide)', date: '2026-12-11', where: 'Wide', imdb: 'tt37363222' },
-    { title: 'The Debut', date: '2026-12-11', where: 'Limited' },
-    { title: 'Clarissa', date: '2026-12-11', where: 'Limited', imdb: 'tt33335610' },
-    { title: 'The Holiday (re-release)', date: '2026-12-11', where: 'Limited', imdb: 'tt0457939' },
-    { title: 'Ink', date: '2026-12-11', where: 'Netflix' },
-    { title: 'Moulin Rouge! (re-release)', date: '2026-12-12', where: 'Event', imdb: 'tt0203009' },
     { title: "Andre Rieu's 2026 Christmas Concert", date: '2026-12-13', where: 'Event' },
     { title: 'Avengers: Doomsday', date: '2026-12-18', where: 'Wide', imdb: 'tt21357150' },
     { title: 'Dune: Part Three', date: '2026-12-18', where: 'Wide', imdb: 'tt31378509' },
@@ -1074,11 +1184,12 @@
     { title: 'Werwulf', date: '2026-12-25', where: 'Wide', imdb: 'tt35514120' },
     { title: 'Jumanji: Open World', date: '2026-12-25', where: 'Wide', imdb: 'tt26735127' },
     { title: 'Mr. Irrelevant', date: '2026-12-25', where: 'Wide' },
-    { title: 'Artificial', date: '2026-12-25', where: 'Wide' },
     { title: 'The Debut (goes wide)', date: '2026-12-25', where: 'Wide' },
+    { title: 'Artificial', date: '2026-12-25', where: 'Limited', imdb: 'tt37171180' },
     { title: 'Look Back', date: '2026-12-30', where: 'Limited', imdb: 'tt31711040' },
     { title: 'Pendulum', date: '2027-01-01', where: 'Wide' },
     { title: 'Cloud Girl', date: '2027-01-08', where: 'Wide' },
+    { title: 'Artificial (goes wide)', date: '2027-01-08', where: 'Wide', imdb: 'tt37171180' },
     { title: 'Everybody Digs Bill Evans', date: '2027-01-08', where: 'Limited', imdb: 'tt34347792' },
     { title: 'The Liberation', date: '2027-01-08', where: 'Limited' },
     { title: 'The Beekeeper 2', date: '2027-01-15', where: 'Wide', imdb: 'tt35935357' },
@@ -1089,11 +1200,25 @@
     { title: 'Tangles', date: '2027-01-15', where: 'Limited', imdb: 'tt22183852' },
     { title: 'The Take', date: '2027-01-15', where: 'Netflix' },
     { title: 'Madoka Magica: Walpurgisnacht Rising', date: '2027-01-16', where: 'Event', imdb: 'tt14521412' },
+    { title: 'Ringu & Ju-On: The Grudge', date: '2027-01-21', where: 'Event' },
     { title: 'Air Bud Returns', date: '2027-01-22', where: 'Wide' },
     { title: 'Animal Friends', date: '2027-01-22', where: 'Wide', imdb: 'tt16911616' },
     { title: 'Lords of War', date: '2027-01-22', where: 'Wide' },
     { title: 'The Third Parent', date: '2027-01-22', where: 'Wide', imdb: 'tt8702454' },
     { title: 'Tangles (goes wide)', date: '2027-01-22', where: 'Wide', imdb: 'tt22183852' },
+    { title: "Gods Don't Give Gifts (goes wide)", date: '2027-01-22', where: 'Wide', imdb: 'tt43702464' },
+    { title: 'Slayground', date: '2027-01-29', where: 'Wide', imdb: 'tt37360759' },
+    { title: 'Karoshi', date: '2027-01-29', where: 'Wide' },
+    { title: 'The Rescue', date: '2027-01-29', where: 'Wide', imdb: 'tt35606013' },
+    { title: 'Witch on the Holy Night', date: '2027-01-29', where: 'Wide', imdb: 'tt31970593' },
+    { title: 'Drag', date: '2027-01-29', where: 'Wide' },
+    { title: 'Maserati: The Brothers', date: '2027-01-29', where: 'Wide' },
+    { title: 'The Prestige (re-release)', date: '2027-01-29', where: 'Wide', imdb: 'tt0482571' },
+    { title: 'Remain', date: '2027-02-05', where: 'Wide', imdb: 'tt35621542' },
+    { title: 'Ice Age: Boiling Point', date: '2027-02-05', where: 'Wide', imdb: 'tt34512981' },
+    { title: 'The Comeback King', date: '2027-02-05', where: 'Wide', imdb: 'tt36593129' },
+    { title: 'Lice', date: '2027-02-05', where: 'Wide' },
+    { title: "Narnia: The Magician's Nephew (IMAX run)", date: '2027-02-10', where: 'Limited' },
   ];
   const MV_HORIZON = 60;
   const mvLink = m => m.imdb

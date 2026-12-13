@@ -274,6 +274,26 @@
     color: var(--tag-c, #a78bfa); border: 1px solid var(--tag-c, #a78bfa);
   }
 
+  /* Book releases (recent + upcoming), refreshed weekly */
+  .bk-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border);
+    border-left: 5px solid #c2750a;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-top: 24px;
+  }
+  .bk-sub { font-size: 11px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 8px 0 6px; }
+  .bk-grid { columns: 2 320px; column-gap: 22px; }
+  .bk-item { break-inside: avoid; margin-bottom: 9px; }
+  .bk-row { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+  .bk-date { font-size: 11px; color: var(--text-secondary); width: 42px; flex-shrink: 0; }
+  .bk-title { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  a.bk-title:hover { text-decoration: underline; }
+  .bk-author { font-weight: 400; color: var(--text-secondary); }
+  .bk-tag { font-size: 10px; font-weight: 600; flex-shrink: 0; padding: 1px 6px; border-radius: 999px; color: var(--tag-c, #c2750a); border: 1px solid var(--tag-c, #c2750a); }
+  .bk-desc { font-size: 12px; color: var(--text-secondary); margin: 2px 0 0 50px; line-height: 1.35; }
+
   /* Embedded calendar: invert the frame to force a dark agenda */
   .cal-frame {
     border: 0;
@@ -916,6 +936,14 @@
     <div class="bc-grid" id="bc-later-grid"></div>
   </div>
 
+  <div class="bk-card" id="books-card">
+    <div class="bc-header">Book releases</div>
+    <div class="bk-sub" id="bk-recent-h">Out recently</div>
+    <div class="bk-grid" id="bk-recent"></div>
+    <div class="bk-sub" id="bk-up-h">Coming up</div>
+    <div class="bk-grid" id="bk-up"></div>
+  </div>
+
   <div class="mv-card" id="movies-card">
     <div class="bc-header">Movies, next 30 days</div>
     <div class="mv-grid" id="mv-grid"></div>
@@ -1080,6 +1108,66 @@
     laterCard.style.display = 'none';
   } else {
     renderBC(laterBC, document.getElementById('bc-later-grid'));
+  }
+
+  // Book releases: refreshed weekly (Sunday) by the book releases scheduled task.
+  // Shows releases from BK_PAST days ago through BK_HORIZON days ahead.
+  // { title, author, date: 'YYYY-MM-DD', genre, desc, url } ; url = publisher/book page or the list it was found on.
+  const BOOKS = [
+    { title: 'Possession Island', author: 'Sarah McCarry', date: '2026-12-01', genre: 'Horror', desc: 'Queer gothic thriller: two estranged women dig into a friend\'s murder on a remote Pacific Northwest island.', url: 'https://bookriot.com/new-horror-book-releases-for-december-2026/' },
+    { title: 'Motherfucking Sharks', author: 'Brian Allen Carr', date: '2026-12-01', genre: 'Horror', desc: 'Chaotic comic horror: a small town shrugs off a stranger\'s warning about killer sharks.', url: 'https://bookriot.com/new-horror-book-releases-for-december-2026/' },
+    { title: 'Exhumation', author: 'Nicholas Binge', date: '2026-12-01', genre: 'Thriller', desc: 'Dark thriller from the author of Ascension.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Barbarian\'s Choice', author: 'Ruby Dixon', date: '2026-12-01', genre: 'Romance', desc: 'New sci-fi alien romance from the Ice Planet Barbarians author.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Queens of an Alien Sun', author: 'Peter F. Hamilton', date: '2026-12-01', genre: 'Sci-Fi', desc: 'New space-set science fiction from Peter F. Hamilton.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'The Best Journey in the World', author: 'Kim Stanley Robinson', date: '2026-12-01', genre: 'Nonfiction', desc: 'Robinson on Antarctica and the people who have gone there (Little, Brown).', url: 'https://lithub.com/lit-hubs-most-anticipated-books-of-2026-part-two/6/' },
+    { title: 'Primeval and Other Times', author: 'Olga Tokarczuk', date: '2026-12-01', genre: 'Literary', desc: 'New edition of the Nobel laureate\'s early village-as-cosmos novel.', url: 'https://www.bustle.com/entertainment/best-new-books-december-2026' },
+    { title: 'Fabrications', author: 'Zachary Mason', date: '2026-12-01', genre: 'Literary', desc: 'New novel from the author of The Lost Books of the Odyssey (Grove).', url: 'https://www.bookbrowse.com/coming_soon?view=month&xdate=1' },
+    { title: 'The Fires of December', author: 'Brandon Sanderson', date: '2026-12-08', genre: 'Fantasy', desc: 'Standalone Cosmere novel: a priestess tries to warn a royal court about a coming plague.', url: 'https://bookriot.com/new-book-releases-december-8-2026/' },
+    { title: 'Vampire Menstrual Syndrome', author: 'S.C. Hunter', date: '2026-12-08', genre: 'Horror', desc: 'Horror-comedy: a woman wakes up buried with no memory, new powers, and a thirst for blood.', url: 'https://bookriot.com/new-book-releases-december-8-2026/' },
+    { title: 'All Things Hidden', author: 'Sherrilyn Kenyon', date: '2026-12-08', genre: 'Horror', desc: 'Horror novel from the Dark-Hunter author.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Sister Svangerd and the Chosen One', author: 'K.J. Parker', date: '2026-12-08', genre: 'Fantasy', desc: 'New fantasy from K.J. Parker, known for dry, cynical, morally gray storytelling.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'And I Am the Arrow', author: 'Pia Ghosh-Roy', date: '2026-12-08', genre: 'Literary', desc: 'Family drama in 1940s Calcutta: a grandmother\'s coma brings old secrets out.', url: 'https://bookriot.com/new-book-releases-december-8-2026/' },
+    { title: 'Don\'t Breathe', author: 'Harry Turtledove', date: '2026-12-22', genre: 'Sci-Fi', desc: 'Science fiction with a horror bent from Harry Turtledove.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'Ravenous', author: 'Mark D. Freeman', date: '2026-12-29', genre: 'Horror', desc: 'Creature horror: a snowstorm traps a Manitoba town with starving polar bears.', url: 'https://bookriot.com/new-horror-book-releases-for-december-2026/' },
+    { title: 'The Butcher of Nazareth', author: 'David Scott Hay', date: '2026-12-29', genre: 'Horror', desc: 'Horror novel; listed in io9\'s December SFF and horror roundup.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'The Divine', author: 'Harper L. Woods', date: '2026-12-29', genre: 'Fantasy', desc: 'Dark romantasy from Harper L. Woods.', url: 'https://gizmodo.com/46-new-sci-fi-fantasy-and-horror-books-releasing-in-december-2000844102' },
+    { title: 'A Court of Forgotten Melody', author: 'Sarah J. Maas', date: '2027-01-12', genre: 'Fantasy', desc: 'New Maas fantasy romance; January\'s most-shelved book on Goodreads.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'The Stars Look Like Home', author: 'TJ Klune', date: '2027-01-12', genre: 'Fantasy', desc: 'A dog sure of his own immortality learns otherwise.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'In One Brief Moment All Eternity', author: 'Elif Shafak', date: '2027-01-12', genre: 'Literary', desc: 'Emma Bovary wrests the pen from Flaubert.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'Black Gold', author: 'Nicole Dennis-Benn', date: '2027-01-12', genre: 'Literary', desc: 'A young woman longs to leave her Maroon community\'s coffee farms in Jamaica\'s Blue Mountains.', url: 'https://bookclubs.com/blog/best-book-club-books-2027' },
+    { title: 'Gentleman Bastard #4 (date unconfirmed)', author: 'Scott Lynch', date: '2027-01-13', genre: 'Fantasy', desc: 'Long-delayed next book in the Locke Lamora series; treat the date with suspicion.', url: 'https://www.risingshadow.net/searchlist/fantasy/2027' },
+    { title: 'Emily Wilde\'s History of Dark Faerie', author: 'Heather Fawcett', date: '2027-01-19', genre: 'Fantasy', desc: 'Next Emily Wilde dark-academia faerie fantasy (exact January date unconfirmed).', url: 'https://www.bookishelf.com/published/2027/january/' },
+    { title: 'Otter Music', author: 'Karen Joy Fowler', date: '2027-02-23', genre: 'Literary', desc: 'Short novel (144 pp.) from the author of We Are All Completely Beside Ourselves.', url: 'https://www.bookbrowse.com/blogs/editor/index.cfm/2026/11/10/Our-Most-Anticipated-Books-for-2027' },
+    { title: 'Backstitch', author: 'Idrissa Simmonds-Nastili', date: '2027-02-23', genre: 'Literary', desc: 'Buzzy debut built on layered family history (Flatiron).', url: 'https://www.bookbrowse.com/blogs/editor/index.cfm/2026/11/10/Our-Most-Anticipated-Books-for-2027' },
+  ];
+  const BK_PAST = 21, BK_HORIZON = 75;
+  const BK_TAG_COLORS = { 'Horror': '#f87171', 'Fantasy': '#a78bfa', 'Sci-Fi': '#38bdf8', 'Literary': '#fbbf24', 'Romance': '#f472b6', 'Thriller': '#fb923c', 'Nonfiction': '#9ca3af' };
+  const bkEsc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const bkSorted = BOOKS.filter(b => { const d = daysUntil(b.date); return d >= -BK_PAST && d <= BK_HORIZON; })
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const bkRecent = bkSorted.filter(b => daysUntil(b.date) <= 0);
+  const bkUp = bkSorted.filter(b => daysUntil(b.date) > 0);
+  const bkRender = (list, grid, head) => {
+    const g = document.getElementById(grid), h = document.getElementById(head);
+    if (!list.length) { g.style.display = 'none'; h.style.display = 'none'; return; }
+    list.forEach(b => {
+      const el = document.createElement('div');
+      el.className = 'bk-item';
+      el.innerHTML = `
+        <div class="bk-row">
+          <span class="bk-date">${daysUntil(b.date) === 0 ? 'Today' : new Date(b.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}</span>
+          <a class="bk-title" href="${bkEsc(b.url)}" target="_blank" rel="noopener" title="${bkEsc(b.title + ' by ' + b.author)}">${bkEsc(b.title)} <span class="bk-author">by ${bkEsc(b.author)}</span></a>
+          <span class="bk-tag" style="--tag-c:${BK_TAG_COLORS[b.genre] || '#c2750a'}">${bkEsc(b.genre)}</span>
+        </div>
+        <div class="bk-desc">${bkEsc(b.desc)}</div>`;
+      g.appendChild(el);
+    });
+  };
+  if (!bkSorted.length) {
+    document.getElementById('books-card').style.display = 'none';
+  } else {
+    bkRender(bkRecent, 'bk-recent', 'bk-recent-h');
+    bkRender(bkUp, 'bk-up', 'bk-up-h');
   }
 
   // Movie releases: hand-curated, refresh monthly. Shows the next MV_HORIZON days.

@@ -1179,26 +1179,31 @@
     { title: 'Avengers: Doomsday', date: '2026-12-18', where: 'Wide', imdb: 'tt21357150' },
     { title: 'Dune: Part Three', date: '2026-12-18', where: 'Wide', imdb: 'tt31378509' },
     { title: "It's a Wonderful Life (re-release)", date: '2026-12-18', where: 'Limited', imdb: 'tt0038650' },
+    { title: 'Ray Gunn', date: '2026-12-18', where: 'Netflix', imdb: 'tt18270542' },
+    { title: 'I Love Boosters', date: '2026-12-18', where: 'Hulu', imdb: 'tt30827810' },
+    { title: 'Onslaught', date: '2026-12-22', where: 'Max', imdb: 'tt32268691' },
     { title: 'The Angry Birds Movie 3', date: '2026-12-23', where: 'Wide', imdb: 'tt32557122' },
     { title: 'The Further Mis-Adventures of Cliff Booth', date: '2026-12-23', where: 'Netflix', imdb: 'tt36408401' },
     { title: 'Werwulf', date: '2026-12-25', where: 'Wide', imdb: 'tt35514120' },
     { title: 'Jumanji: Open World', date: '2026-12-25', where: 'Wide', imdb: 'tt26735127' },
-    { title: 'Mr. Irrelevant', date: '2026-12-25', where: 'Wide' },
-    { title: 'The Debut (goes wide)', date: '2026-12-25', where: 'Wide' },
+    { title: 'Mr. Irrelevant', date: '2026-12-25', where: 'Wide', imdb: 'tt30093348' },
+    { title: 'The Debut (goes wide)', date: '2026-12-25', where: 'Wide', imdb: 'tt34718200' },
     { title: 'Artificial', date: '2026-12-25', where: 'Limited', imdb: 'tt37171180' },
+    { title: 'Mortal Kombat II', date: '2026-12-28', where: 'Prime', imdb: 'tt17490712' },
     { title: 'Look Back', date: '2026-12-30', where: 'Limited', imdb: 'tt31711040' },
     { title: 'Pendulum', date: '2027-01-01', where: 'Wide' },
     { title: 'Cloud Girl', date: '2027-01-08', where: 'Wide' },
     { title: 'Artificial (goes wide)', date: '2027-01-08', where: 'Wide', imdb: 'tt37171180' },
     { title: 'Everybody Digs Bill Evans', date: '2027-01-08', where: 'Limited', imdb: 'tt34347792' },
     { title: 'The Liberation', date: '2027-01-08', where: 'Limited' },
+    { title: 'Ink', date: '2027-01-08', where: 'Netflix', imdb: 'tt37967547' },
     { title: 'The Beekeeper 2', date: '2027-01-15', where: 'Wide', imdb: 'tt35935357' },
     { title: 'Bunker', date: '2027-01-15', where: 'Wide' },
     { title: 'Children of Blood and Bone', date: '2027-01-15', where: 'Wide', imdb: 'tt6779038' },
     { title: 'Fing!', date: '2027-01-15', where: 'Wide', imdb: 'tt31888498' },
     { title: 'River', date: '2027-01-15', where: 'Wide' },
     { title: 'Tangles', date: '2027-01-15', where: 'Limited', imdb: 'tt22183852' },
-    { title: 'The Take', date: '2027-01-15', where: 'Netflix' },
+    { title: 'The Take', date: '2027-01-15', where: 'Netflix', imdb: 'tt12455636' },
     { title: 'Madoka Magica: Walpurgisnacht Rising', date: '2027-01-16', where: 'Event', imdb: 'tt14521412' },
     { title: 'Ringu & Ju-On: The Grudge', date: '2027-01-21', where: 'Event' },
     { title: 'Air Bud Returns', date: '2027-01-22', where: 'Wide' },
@@ -1214,17 +1219,18 @@
     { title: 'Drag', date: '2027-01-29', where: 'Wide' },
     { title: 'Maserati: The Brothers', date: '2027-01-29', where: 'Wide' },
     { title: 'The Prestige (re-release)', date: '2027-01-29', where: 'Wide', imdb: 'tt0482571' },
+    { title: 'Just Picture It', date: '2027-01-29', where: 'Netflix', imdb: 'tt37599356' },
     { title: 'Remain', date: '2027-02-05', where: 'Wide', imdb: 'tt35621542' },
     { title: 'Ice Age: Boiling Point', date: '2027-02-05', where: 'Wide', imdb: 'tt34512981' },
     { title: 'The Comeback King', date: '2027-02-05', where: 'Wide', imdb: 'tt36593129' },
     { title: 'Lice', date: '2027-02-05', where: 'Wide' },
-    { title: "Narnia: The Magician's Nephew (IMAX run)", date: '2027-02-10', where: 'Limited' },
+    { title: "Narnia: The Magician's Nephew (IMAX run)", date: '2027-02-10', where: 'Limited', imdb: 'tt9077514' },
   ];
   const MV_HORIZON = 60;
   const mvLink = m => m.imdb
     ? `https://www.imdb.com/title/${m.imdb}/`
     : `https://www.imdb.com/find/?s=tt&q=${encodeURIComponent(m.title.replace(/\s*\((re-release|goes wide)\)$/, ''))}`;
-  const MV_TAG_COLORS = { 'Wide': '#a78bfa', 'Limited': '#9ca3af', 'Event': '#fbbf24', 'Netflix': '#f87171', 'Prime': '#38bdf8', 'Apple TV': '#cbd5e1' };
+  const MV_TAG_COLORS = { 'Wide': '#a78bfa', 'Limited': '#9ca3af', 'Event': '#fbbf24', 'Netflix': '#f87171', 'Prime': '#38bdf8', 'Apple TV': '#cbd5e1', 'Max': '#818cf8', 'Disney+': '#60a5fa', 'Hulu': '#4ade80' };
 
   const mvList = MOVIES
     .filter(m => { const d = daysUntil(m.date); return d >= 0 && d <= MV_HORIZON; })

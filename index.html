@@ -657,6 +657,7 @@
     <div class="tile" style="--card-color:#0d9488;" onclick="openModal('writing')"><div class="tile-header"><i class="ti ti-pencil"></i><span class="swatch"></span><h2>Writing</h2></div></div>
     <div class="tile" style="--card-color:#db2777;" onclick="openModal('podcasts')"><div class="tile-header"><i class="ti ti-microphone-2"></i><span class="swatch"></span><h2>Podcasts</h2></div></div>
     <div class="tile" style="--card-color:#c2750a;" onclick="openModal('bookstores')"><div class="tile-header"><i class="ti ti-book"></i><span class="swatch"></span><h2>Bookstores and libraries</h2></div></div>
+    <div class="tile" style="--card-color:#0891b2;" onclick="openModal('classes')"><div class="tile-header"><i class="ti ti-school"></i><span class="swatch"></span><h2>Classes</h2></div></div>
     <div class="tile" style="--card-color:#7c3aed;" onclick="openModal('qt')"><div class="tile-header"><i class="ti ti-books"></i><span class="swatch"></span><h2>QT library</h2></div></div>
     <div class="tile" style="--card-color:#ef4444;" onclick="openModal('home')"><div class="tile-header"><i class="ti ti-home"></i><span class="swatch"></span><h2>Home admin</h2></div></div>
     <div class="tile" style="--card-color:#e0407a;" onclick="openModal('derby')"><div class="tile-header"><i class="ti ti-shirt-sport"></i><span class="swatch"></span><h2>Roller derby</h2></div></div>
@@ -840,6 +841,34 @@
         <li><a href="https://claude.ai/project/01a0e28e-2a7a-7391-bf84-a54c187cde80" target="_blank"><i class="ti ti-folder link-icon"></i>Outdoors<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://claude.ai/project/019eda8c-e20e-74ad-a9e2-3c64a88dd9c6" target="_blank"><i class="ti ti-folder link-icon"></i>Daily Writing<i class="ti ti-external-link ext"></i></a></li>
         <li><a href="https://claude.ai/project/01a0a0ef-e993-7068-970c-3597222f5226" target="_blank"><i class="ti ti-folder link-icon"></i>Insurance<i class="ti ti-external-link ext"></i></a></li>
+      </ul>
+    </div>
+
+    <div class="modal" id="modal-classes" style="--card-color:#0891b2;" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">&#x00D7;</button>
+      <h2><i class="ti ti-school"></i> Classes</h2>
+      <ul class="links">
+        <li><a href="https://www.boston.gov/BCYF-Registration" target="_blank"><i class="ti ti-school link-icon"></i>Allston / Boston (BCYF)<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://boston.gov/community-centers/bcyf-jacksonmann" target="_blank"><i class="ti ti-school link-icon"></i>Jackson Mann (Allston)<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://arlingtonma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Arlington Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://ashlandma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Ashland Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://doverrec.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Dover Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://framinghamma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Framingham Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://holliston.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Holliston Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://hopkintonma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Hopkinton Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://medfieldma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Medfield Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://medwayma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Medway Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://millisrecreation.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Millis Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://register.communitypass.net/natick" target="_blank"><i class="ti ti-school link-icon"></i>Natick Community Services<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://needhamprograms.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Needham Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://newtonma.gov/government/seniors/programs" target="_blank"><i class="ti ti-school link-icon"></i>Newton Cooper Center<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://www.myactivecenter.com" target="_blank"><i class="ti ti-school link-icon"></i>Cooper Center sign-up (MyActiveCenter)<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://sherbornma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Sherborn Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://southborough.recdesk.com" target="_blank"><i class="ti ti-school link-icon"></i>Southborough Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://sudburyma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Sudbury Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://waylandrec.activityreg.com" target="_blank"><i class="ti ti-school link-icon"></i>Wayland Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://wellesleyrec.org" target="_blank"><i class="ti ti-school link-icon"></i>Wellesley Rec<i class="ti ti-external-link ext"></i></a></li>
+        <li><a href="https://westboroma.myrec.com" target="_blank"><i class="ti ti-school link-icon"></i>Westborough Rec<i class="ti ti-external-link ext"></i></a></li>
       </ul>
     </div>
 

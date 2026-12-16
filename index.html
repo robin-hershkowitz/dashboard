@@ -580,6 +580,41 @@
     color: var(--card-color, var(--text));
   }
 
+
+  /* Latest event pulls (scheduled tasks write events.json / outdoor.json) */
+  .pull-strip { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .pull-strip .tile { flex: 1 1 220px; width: auto; margin-bottom: 0; display: block; }
+  .pull-badge {
+    margin-left: auto; min-width: 24px; padding: 2px 8px; border-radius: 999px;
+    background: var(--card-color, var(--accent)); color: #fff;
+    font-size: 12px; font-weight: 700; text-align: center; line-height: 18px;
+  }
+  .pull-badge:empty { display: none; }
+  .modal.pull-modal { max-width: 560px; }
+  .pull-meta { font-size: 12px; color: var(--text-secondary); margin: -8px 0 12px; }
+  .pull-empty { font-size: 14px; color: var(--text-secondary); padding: 6px 0; }
+  .pull-cat {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.10em; text-transform: uppercase;
+    color: var(--text-secondary); margin: 14px 0 8px; padding-bottom: 4px;
+    border-bottom: 1px solid rgba(255,247,235,0.10);
+  }
+  .pull-item { display: flex; gap: 10px; margin-bottom: 12px; }
+  .pull-num {
+    flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%;
+    background: color-mix(in srgb, var(--card-color, var(--accent)) 22%, var(--card-bg));
+    color: var(--card-color, var(--accent)); font-size: 12px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .pull-body { min-width: 0; }
+  .pull-title { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.35; }
+  .pull-when, .pull-where, .pull-detail { font-size: 12.5px; color: var(--text-secondary); line-height: 1.4; }
+  .pull-detail { font-style: italic; }
+  .pull-links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 3px; }
+  .pull-links a {
+    font-size: 12.5px; color: var(--card-color, var(--accent)); text-decoration: none; font-weight: 600;
+  }
+  .pull-links a:hover { text-decoration: underline; }
+
   footer {
     text-align: center;
     margin-top: 40px;
@@ -645,6 +680,12 @@
     </a>
   </div>
 
+  <!-- Latest event pulls: data comes from events.json and outdoor.json, written by the scheduled tasks -->
+  <div class="pull-strip">
+    <div class="tile" style="--card-color:#2563eb;" onclick="openModal('pull-events')"><div class="tile-header"><i class="ti ti-calendar-event"></i><span class="swatch"></span><h2>Nightly events</h2><span class="pull-badge" id="badge-pull-events"></span></div></div>
+    <div class="tile" style="--card-color:#4d7c0f;" onclick="openModal('pull-outdoor')"><div class="tile-header"><i class="ti ti-tent"></i><span class="swatch"></span><h2>Outdoor classes</h2><span class="pull-badge" id="badge-pull-outdoor"></span></div></div>
+  </div>
+
   <!-- Trip countdowns -->
   <div class="countdowns">
     <div class="countdown-card" id="countdowns"></div>
@@ -689,6 +730,8 @@
   <!-- Modal overlay -->
   <div class="modal-overlay" id="overlay" onclick="closeModal()">
     <div class="modal" id="modal-bc" onclick="event.stopPropagation()" role="dialog" aria-modal="true"></div>
+    <div class="modal pull-modal" id="modal-pull-events" style="--card-color:#2563eb;" onclick="event.stopPropagation()"></div>
+    <div class="modal pull-modal" id="modal-pull-outdoor" style="--card-color:#4d7c0f;" onclick="event.stopPropagation()"></div>
 
 
     <div class="modal" id="modal-everyday" style="--card-color:#6c5ce7;" onclick="event.stopPropagation()">
@@ -1251,6 +1294,57 @@
       mvGrid.appendChild(el);
     });
   }
+
+  // Latest event pulls. Each scheduled task overwrites its JSON file every run:
+  // { runDate: 'YYYY-MM-DD', items: [ { n, category, title, date: 'YYYY-MM-DD', time, venue, town, cost, details: [..], links: [[label, url], ..] } ] }
+  // Only the most recent run is shown; an empty items list means nothing new that run.
+  const PULLS = [
+    { id: 'pull-events', file: 'events.json', title: 'Nightly events', icon: 'ti-calendar-event', empty: 'Nothing new tonight.', reply: 'Reply in #events on Slack to add any of these.' },
+    { id: 'pull-outdoor', file: 'outdoor.json', title: 'Outdoor classes', icon: 'ti-tent', empty: 'Nothing new today.', reply: 'Reply to the task\'s notification to add any of these.' },
+  ];
+  function pullDate(d) {
+    return new Date(d + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  }
+  function renderPull(p, data) {
+    const m = document.getElementById('modal-' + p.id);
+    const items = (data && Array.isArray(data.items)) ? data.items : [];
+    let html = `<button class="modal-close" onclick="closeModal()">&#x00D7;</button>
+      <h2><i class="ti ${p.icon}"></i> ${p.title}</h2>`;
+    if (!data) {
+      html += `<div class="pull-empty">Couldn't load the latest results.</div>`;
+    } else if (!data.runDate) {
+      html += `<div class="pull-empty">No results yet. This fills in after the next scheduled run.</div>`;
+    } else {
+      html += `<div class="pull-meta">Latest run: ${escHTML(pullDate(data.runDate))}${items.length ? ' · ' + items.length + ' new' : ''}</div>`;
+      if (!items.length) {
+        html += `<div class="pull-empty">${p.empty}</div>`;
+      } else {
+        let cat = null;
+        items.forEach((it, i) => {
+          if (it.category && it.category !== cat) { cat = it.category; html += `<div class="pull-cat">${escHTML(cat)}</div>`; }
+          const when = [it.date ? pullDate(it.date) : '', it.time || ''].filter(Boolean).join(' · ');
+          const where = [it.venue, it.town].filter(Boolean).join(', ') + (it.cost ? (it.venue || it.town ? ' · ' : '') + it.cost : '');
+          html += `<div class="pull-item"><div class="pull-num">${escHTML(it.n || i + 1)}</div><div class="pull-body">
+            <div class="pull-title">${escHTML(it.title || '')}</div>
+            ${when ? `<div class="pull-when">${escHTML(when)}</div>` : ''}
+            ${where ? `<div class="pull-where">${escHTML(where)}</div>` : ''}
+            ${(it.details || []).map(d => `<div class="pull-detail">${escHTML(d)}</div>`).join('')}
+            ${(it.links && it.links.length) ? `<div class="pull-links">${it.links.filter(l => /^https?:/.test(l[1] || '')).map(([l, u]) => `<a href="${escHTML(u)}" target="_blank" rel="noopener">${escHTML(l)}</a>`).join('')}</div>` : ''}
+          </div></div>`;
+        });
+        html += `<div class="pull-meta" style="margin:14px 0 0;">${p.reply}</div>`;
+      }
+    }
+    m.innerHTML = html;
+    document.getElementById('badge-' + p.id).textContent = items.length ? items.length : '';
+  }
+  PULLS.forEach(p => {
+    renderPull(p, { runDate: null, items: [] });
+    fetch(p.file + '?t=' + Date.now(), { cache: 'no-store' })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(data => renderPull(p, data))
+      .catch(() => renderPull(p, null));
+  });
 
   function openModal(id) {
     document.querySelectorAll('.modal').forEach(m => m.style.display = 'none');

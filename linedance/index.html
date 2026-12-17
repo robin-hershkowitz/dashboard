@@ -10,15 +10,15 @@
 /* Layout: stacked. Videos grid on top, then weekly nights by day, one-off dates, organizer cards. */
 :root{
   --bg:#F3F1F7; --surface:#FFFFFF; --ink:#1E1A2B; --muted:#6B6580; --line:#E2DEEA;
-  --accent:#C2185B; --accent-soft:#FBE3EE; --teal:#0B7A75; --teal-soft:#DDF2F0; --gold:#B7791F; --gold-soft:#FBF0DC;
+  --accent:#C2185B; --accent-soft:#FBE3EE; --teal:#0B7A75; --teal-soft:#DDF2F0; --gold:#B7791F; --gold-soft:#FBF0DC; --nh:#2F5DCC; --nh-soft:#E3EAFB;
   --display:"Rye", Georgia, serif; --body:"Inter", system-ui, -apple-system, sans-serif; --mono:"JetBrains Mono", ui-monospace, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#15131C; --surface:#1F1C29; --ink:#EEEAF6; --muted:#A39DB8; --line:#322E40;
-  --accent:#F06292; --accent-soft:#3A1F2D; --teal:#4FC3BA; --teal-soft:#16302F; --gold:#E8B45A; --gold-soft:#33291A; color-scheme:dark}}
+  --accent:#F06292; --accent-soft:#3A1F2D; --teal:#4FC3BA; --teal-soft:#16302F; --gold:#E8B45A; --gold-soft:#33291A; --nh:#7FA2F5; --nh-soft:#1B2440; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#15131C; --surface:#1F1C29; --ink:#EEEAF6; --muted:#A39DB8; --line:#322E40;
-  --accent:#F06292; --accent-soft:#3A1F2D; --teal:#4FC3BA; --teal-soft:#16302F; --gold:#E8B45A; --gold-soft:#33291A; color-scheme:dark}
+  --accent:#F06292; --accent-soft:#3A1F2D; --teal:#4FC3BA; --teal-soft:#16302F; --gold:#E8B45A; --gold-soft:#33291A; --nh:#7FA2F5; --nh-soft:#1B2440; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
@@ -75,6 +75,12 @@ h2{font-family:var(--body);font-size:1.05rem;font-weight:700;margin:0;text-trans
 .tag.suburbs{background:var(--teal-soft);color:var(--teal)}
 .tag.worcester{background:var(--gold-soft);color:var(--gold)}
 .tag.mine{background:var(--accent);color:#fff}
+/* New Hampshire listings: blue, outside the usual 1-hour range */
+.tag.nh{background:var(--nh);color:#fff}
+.ev.nh{border-color:var(--nh);border-left:5px solid var(--nh);background:var(--nh-soft)}
+.org.nh{border-color:var(--nh);border-left:5px solid var(--nh);background:var(--nh-soft)}
+.org.nh h3,.ev.nh h3{color:var(--nh)}
+.ev .miles{font-size:.82rem;color:var(--nh);font-weight:600}
 .dayhead{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--accent);margin:14px 0 2px}
 .dayhead:first-child{margin-top:0}
 .dayhead{border-bottom:1px solid var(--line);padding-bottom:4px}
@@ -205,11 +211,17 @@ footer{color:var(--muted);font-size:.8rem}
         <span class="price">$10 most classes · 508-963-7104</span>
         <a href="https://www.facebook.com/Michellelinedance" target="_blank" rel="noopener">Facebook page</a>
       </div>
+      <div class="org nh">
+        <h3>Line Dance Max (New Hampshire)</h3>
+        <p>Ginger Kozlowski's classes in Hooksett (Mon) and Bedford (Tue, Thu), plus Saturday socials in Bedford about twice a month. Shown in blue because it's in NH, about 62 to 72 miles from home. Mailing list newsletter goes out Sunday evenings.</p>
+        <span class="price">$5 to $10 a night · apljacker@gmail.com</span>
+        <a href="https://sites.google.com/site/linedancemax/home" target="_blank" rel="noopener">Line Dance Max site</a>
+      </div>
     </div>
   </section>
 
   <dialog id="dlg" aria-labelledby="dlgTitle"><button id="dlgClose" class="x" type="button" aria-label="Close">&times;</button><div id="dlgBody"></div></dialog>
-  <footer>Schedules from your Line Dancing Google Calendar and each organizer's site, checked Dec 13, 2026. Times are Eastern. Pop-ups that move around are marked "confirm date"; check the source link before you go.</footer>
+  <footer>Schedules from your Line Dancing Google Calendar and each organizer's site, checked Dec 13, 2026 (Line Dance Max added Dec 17). Blue cards are in New Hampshire, outside the usual 1-hour range. Times are Eastern. Pop-ups that move around are marked "confirm date"; check the source link before you go.</footer>
 </div>
 
 <script>
@@ -246,9 +258,14 @@ const EVENTS=[
  {name:"Rascals (Fri)",where:"70 James St, Worcester",region:"worcester",kind:"weekly",dow:5,time:"7:30 PM",lessons:"Beginner to intermediate, 7:30 to 9, then open dancing",tags:["$10","21+"],org:"Rascals",src:"https://rascalsworcester.com/line-dancing/"},
  {name:"Rascals Saturday Party",where:"70 James St, Worcester",region:"worcester",kind:"date",date:"2026-11-28",time:"7:00 PM",lessons:"Line dance party",tags:["$10","21+"],org:"Rascals",src:"https://rascalsworcester.com/events/saturday-night-line-dance-party-nov-2026/"},
  {name:"JK Dance: Arlington Sunday",where:"Calvary Church, 300 Mass Ave, Arlington",region:"suburbs",kind:"weekly",dow:0,time:"6:15 PM",lessons:"Beginner 6:15 to 7:15, Improver+ 7:30 to 8:30",tags:["$10 suggested donation","Cash or Venmo","Drop-in"],org:"Julie Kaufmann Dancin'",src:"https://jkdance.com/class-details/"},
+ {name:"Line Dance Max: Hooksett Monday",where:"Hooksett Town Hall, 35 Main St, Hooksett, NH",region:"nh",kind:"weekly",dow:1,time:"6:30 PM",lessons:"Absolute beginner 6:30, experienced beginner 7:30",tags:["$5 / $7","$10 both classes"],org:"Line Dance Max",src:"https://sites.google.com/site/linedancemax/home",miles:72},
+ {name:"Line Dance Max: Bedford Tuesday",where:"Bedford Old Town Hall, 10 Meetinghouse Rd, Bedford, NH",region:"nh",kind:"weekly",dow:2,time:"6:00 PM",lessons:"Absolute beginner 6 to 7:30, experienced beginner and practice 7:30 to 8:30",tags:["$5 / $7","$10 both classes"],org:"Line Dance Max",src:"https://sites.google.com/site/linedancemax/home",miles:62},
+ {name:"Line Dance Max: Bedford Thursday",where:"Bedford Old Town Hall, 10 Meetinghouse Rd, Bedford, NH",region:"nh",kind:"weekly",dow:4,time:"6:00 PM",lessons:"Beginner/improver 6 to 7 (some experience needed), intermediate 7 to 9",tags:["$7 per class","$10 both classes"],org:"Line Dance Max",src:"https://sites.google.com/site/linedancemax/home",miles:62},
+ {name:"Line Dance Max: Saturday Social",where:"Bedford Old Town Hall, 10 Meetinghouse Rd, Bedford, NH",region:"nh",kind:"floating",dow:6,freq:"Next: Dec 19, Jan 2, Jan 16, Jan 30 only",time:"7:00 PM",lessons:"Short lesson at 7, then dancing until 10 or 10:30",tags:["$10","All levels","No bar, bring water"],org:"Line Dance Max",src:"https://sites.google.com/site/linedancemax/home",miles:62},
+ {name:"603 Line Dance Weekend",where:"Manchester, NH",region:"nh",kind:"date",date:"2027-04-30",time:"Fri",lessons:"Weekend event, Apr 30 to May 2",tags:["Registration required"],org:"Line Dance Max",src:"https://sites.google.com/site/linedancemax/home",miles:68},
  {name:"Needham Rec: Line Dancing",where:"Rosemary Recreation Complex, Needham",region:"suburbs",kind:"date",date:"2027-01-20",time:"7:00 PM",lessons:"8 Wednesdays, Jan 20 to Mar 17 (no class Feb 17), with Paul Hughes",tags:["You're registered","$120"],org:"Needham Park & Rec",src:"https://www.rec.us/sections/072cc91b-db2a-42d2-85fc-ce9270f2e44d",mine:true},
 ];
-const RLABEL={boston:"Boston & Cambridge",suburbs:"Suburbs",worcester:"Worcester",north:"North Shore",west:"Western MA / CT"};
+const RLABEL={boston:"Boston & Cambridge",suburbs:"Suburbs",worcester:"Worcester",north:"North Shore",west:"Western MA / CT",nh:"New Hampshire"};
 
 const VIDEOS=[
  {grp:"Start with the basics",kind:"basics",id:"CSd0WplCtwk",t:44,title:"Beginner line dance tutorial: an easy dance for new dancers",by:"Line Dance with Coral"},
@@ -291,6 +308,11 @@ const DETAILS={
  "Rascals (Fri)":{addr:"70 James St, Worcester, MA 01603",hours:"Doors 7 PM, lessons 7:30 to 9, open dancing until close",age:"21+",cover:"$10",format:"Beginner to intermediate lessons with Chris Goodney, Jake Downing and team",about:"Rascals' schedule page is older, so confirm before going.",page:"https://rascalsworcester.com/line-dancing/"},
  "Rascals Saturday Party":{addr:"70 James St, Worcester, MA 01603",hours:"Doors 7 PM",age:"21+",cover:"$10 at the door",format:"Line dance party",page:"https://rascalsworcester.com/events/saturday-night-line-dance-party-nov-2026/"},
  "Needham Rec: Line Dancing":{addr:"Rosemary Recreation Complex, 178 Rosemary St, Needham, MA 02492",hours:"Wednesdays 7 to 8 PM, from Jan 20 (8 sessions, no class Feb 17)",cover:"$120 (you're registered)",format:"Class with Paul Hughes",about:"Confirmed dates Jan 20, Jan 27, Feb 3, Feb 10, Feb 24. The last three are estimated.",page:"https://www.rec.us/sections/072cc91b-db2a-42d2-85fc-ce9270f2e44d"},
+ "Line Dance Max: Hooksett Monday":{addr:"35 Main St, Hooksett, NH",hours:"6:30 to 8:30 PM",cover:"$5 absolute beginner, $7 experienced beginner, $10 for both (honor system, pay as you go)",format:"6:30 to 7:30 absolute beginner, 7:30 to 8:30 experienced beginner",about:"Ginger Kozlowski's classes. Distance from home (110 Riverpath Dr, Framingham): approx. 72 miles. Class is in the gym; enter around the back of the town hall.",page:"https://sites.google.com/site/linedancemax/home"},
+ "Line Dance Max: Bedford Tuesday":{addr:"10 Meetinghouse Rd, Bedford, NH",hours:"6 to 8:30 PM",cover:"$5 absolute beginner, $7 experienced beginner, $10 for both (honor system, pay as you go)",format:"6 to 7:30 absolute beginner, 7:30 to 8:30 experienced beginner and practice",about:"Ginger Kozlowski's classes. Distance from home (110 Riverpath Dr, Framingham): approx. 62 miles. Park in the BCTV lots and come upstairs.",page:"https://sites.google.com/site/linedancemax/home"},
+ "Line Dance Max: Bedford Thursday":{addr:"10 Meetinghouse Rd, Bedford, NH",hours:"6 to 9 PM",cover:"$7 per class, $10 for both",format:"6 to 7 beginner/improver (new this season, not for absolute beginners), 7 to 9 intermediate lessons and practice",about:"Ginger Kozlowski's classes. Distance from home (110 Riverpath Dr, Framingham): approx. 62 miles. Park in the BCTV lots and come upstairs.",page:"https://sites.google.com/site/linedancemax/home"},
+ "Line Dance Max: Saturday Social":{addr:"10 Meetinghouse Rd, Bedford, NH",hours:"7 PM to about 10 or 10:30 PM",age:"All levels",cover:"$10",freq:"About twice a month. Listed dates: Dec 19; Jan 2, 16, 30; Feb 13, 27; Mar 27; Apr 10, 24; May 8, 22 (2027).",format:"Short lesson at 7, then social dancing. Line dances get the floor when called.",about:"Ginger Kozlowski's classes. Distance from home (110 Riverpath Dr, Framingham): approx. 62 miles. No bar or food, so bring water and snacks.",page:"https://sites.google.com/site/linedancemax/home"},
+ "603 Line Dance Weekend":{addr:"Manchester, NH",hours:"Friday Apr 30 to Sunday May 2, 2027",format:"Line dance weekend; details and registration on the 603 dance weekend page of the Line Dance Max site",about:"Distance from home (110 Riverpath Dr, Framingham): approx. 68 miles.",page:"https://sites.google.com/site/linedancemax/home"},
  "JK Dance: Arlington Sunday":{addr:"Calvary Church, 300 Massachusetts Ave, Arlington, MA",hours:"Beginner 6:15 to 7:15 PM, Improver+ 7:30 to 8:30 PM",cover:"$10 suggested donation, cash or Venmo",format:"Drop-in class with Julie Kaufmann. She reviews most dances and takes requests.",about:"Held in the church's Fellowship Hall. Use the doors on Linwood Street.",page:"https://jkdance.com/class-details/"},
  "Swampscott Northshore Line Dancing":{addr:"40 Monument Ave, Swampscott, MA 01907",hours:"3 to 5 PM",cover:"$15, book online (50 spots)",format:"2-hour session",about:"Held at the First Church in Swampscott Congregational, booked through Astro Rose's Spiritual Shoppe.",page:"https://astrorosesspiritualshoppe.as.me/schedule/3b8f5349/?categories%5b%5d=Line%20Dancing"},
 };
@@ -312,9 +334,9 @@ const today=todayET();
 let region="all";
 const ORDER=[1,2,3,4,5,6,0];
 function tagsHtml(e){return `<div class="tags"><span class="tag ${e.region}">${RLABEL[e.region]}</span>${e.freq?`<span class="tag check">${e.freq}${/only$/.test(e.freq)?"":": confirm date"}</span>`:""}${e.tags.map(t=>`<span class="tag${t==="You're registered"?" mine":""}">${t}</span>`).join("")}</div>`}
-function card(day,e){return `<article class="ev">
+function card(day,e){return `<article class="ev${e.region==="nh"?" nh":""}">
     <div class="when"><span class="wd">${day}</span><span class="tm">${e.time.replace(" ","&nbsp;")}</span></div>
-    <div><h3>${e.name}</h3><div class="where">${e.where} · ${e.org}</div><div class="lessons">Lessons: <span>${e.lessons}</span></div>${tagsHtml(e)}<button class="src" type="button" data-i="${EVENTS.indexOf(e)}">Details</button></div></article>`}
+    <div><h3>${e.name}</h3><div class="where">${e.where} · ${e.org}</div>${e.miles?`<div class="miles">About ${e.miles} miles from home</div>`:""}<div class="lessons">Lessons: <span>${e.lessons}</span></div>${tagsHtml(e)}<button class="src" type="button" data-i="${EVENTS.indexOf(e)}">Details</button></div></article>`}
 function render(){
   const ok=e=>region==="all"||e.region===region;
   const weekly=EVENTS.filter(e=>(e.kind==="weekly"||e.kind==="floating"||e.kind==="lastFri")&&ok(e));

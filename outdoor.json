@@ -1,4 +1,56 @@
 {
-  "runDate": null,
-  "items": []
+  "runDate": "2026-12-17",
+  "items": [
+    {
+      "n": 1,
+      "category": "Fishing",
+      "title": "Fly Tying Class: Introductory / Beginner (Fly Tier's Boot Camp)",
+      "date": "2027-01-23",
+      "time": "11:00am-4:00pm",
+      "venue": "Stone River Outfitters, 1 NH Route 101A, Unit 1",
+      "town": "Amherst, NH",
+      "cost": "$75",
+      "details": [
+        "About 1 hr 15 min drive from Framingham",
+        "Beginner OK: no experience needed (age 12+); all materials, vise and tools provided; max 10 students",
+        "No license needed",
+        "Conflicts: MassWildlife Bowhunter Ed (Bourne) and Mass Audubon Magazine Beach tracking on Of Interest the same day",
+        "Registration open (Add to Cart on the class page)"
+      ],
+      "links": [["Register / event page", "https://www.stoneriveroutfitters.com/classes-events/fly-tying-class-introductory-beginner-012327.html"]]
+    },
+    {
+      "n": 2,
+      "category": "Fishing",
+      "title": "Intro to Trout Spey (NH Rivers Guide Service)",
+      "date": "2027-03-27",
+      "venue": "Stone River Outfitters, then Souhegan River",
+      "town": "Amherst, NH",
+      "cost": "$125",
+      "details": [
+        "About 1 hr 15 min drive from Framingham; about 4 hrs, classroom then on-water casting",
+        "Prerequisites not stated; Spey is a two-handed casting style, so basic fly casting helps. Equipment loaned free; 2-3 students per session",
+        "Likely needs a NH nonresident fishing license for on-water practice",
+        "Book by email davenhrivers@gmail.com or 603-554-0067 (Dave)"
+      ],
+      "links": [["Event page", "https://nhriversguide.com/learn-to-fly-fish/"]]
+    },
+    {
+      "n": 3,
+      "category": "Fishing",
+      "title": "Presentation: Fly Fishing for Smallmouth (free)",
+      "date": "2027-04-10",
+      "time": "11:00am-12:00pm",
+      "venue": "Stone River Outfitters (upstairs conference room)",
+      "town": "Amherst, NH",
+      "cost": "Free",
+      "details": [
+        "About 1 hr 15 min drive from Framingham",
+        "No prerequisites; talk plus bass fly tying demo",
+        "No license needed",
+        "RSVP required: nate@stoneriveroutfitters.com or 603-472-3191; limited seating"
+      ],
+      "links": [["Event page", "https://www.stoneriveroutfitters.com/classes-events/presentation-fly-fishing-for-smallmouth-041027.html"]]
+    }
+  ]
 }

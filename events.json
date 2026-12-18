@@ -1,4 +1,407 @@
 {
-  "runDate": null,
-  "items": []
+  "runDate": "2026-12-18",
+  "items": [
+    {
+      "n": 1,
+      "category": "Lectures",
+      "title": "Astronomy on Tap Boston: 10th Anniversary",
+      "date": "2027-01-30",
+      "time": "6pm",
+      "venue": "Lamplighter CX",
+      "town": "Cambridge",
+      "cost": "Free",
+      "details": [
+        "Free space-science talks plus trivia, marking 10 years of the series",
+        "(end time not listed)"
+      ],
+      "links": [
+        [
+          "Link",
+          "https://astronomyontap.org/locations/boston-ma/"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "category": "Lectures",
+      "title": "National Geographic Live: Earth After Dark (Babak Tafreshi)",
+      "date": "2027-01-17",
+      "time": "3-5pm",
+      "venue": "Shalin Liu Performance Center, 37 Main St",
+      "town": "Rockport",
+      "cost": "$32",
+      "details": [
+        "Science and night-sky talk by a night-sky photographer"
+      ],
+      "links": [
+        [
+          "Tickets",
+          "https://eventvesta.com/events/160381/t/tickets"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/national-geographic-live-earth-after-dark"
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "category": "Lectures",
+      "title": "Jeff Belanger: The Dead of Winter",
+      "date": "2027-01-13",
+      "time": "6-7:30pm",
+      "venue": "Millbury Public Library, 128 Elm St",
+      "town": "Millbury",
+      "cost": "Free",
+      "details": [
+        "New England ghosts and legends",
+        "Other dates: Fall River Public Library Wed 1/20, 6-7:30pm; Lunenburg Public Library Thu 2/11, 6:30-8pm; Wicked Strange New England at Townsend Public Library Tue 1/19, 6:30-8pm"
+      ],
+      "links": [
+        [
+          "Link",
+          "https://jeffbelanger.com/event/the-dead-of-winter-with-jeff-belanger-at-the-millbury-public-library/"
+        ],
+        [
+          "All dates",
+          "https://jeffbelanger.com/events/tag/massachusetts/list"
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "category": "Games",
+      "title": "Watson Adventures: Murder at the Art Museum Scavenger Hunt",
+      "date": "2027-01-09",
+      "time": "2-4:30pm",
+      "venue": "Museum of Fine Arts, 465 Huntington Ave",
+      "town": "Boston",
+      "cost": "$19 plus museum admission",
+      "details": [
+        "Adults; buy in advance",
+        "Murder-mystery hunt through the MFA galleries"
+      ],
+      "links": [
+        [
+          "Organizer",
+          "https://watsonadventures.com/hunt/the-mfa-murder-scavenger-hunt-boston/"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/watson-adventures-murder-at-the-art-museum-scavenger-hunt--8"
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "category": "Games",
+      "title": "Mahjong @ Ten Trees Books",
+      "date": "2027-02-02",
+      "time": "10:30am-12:30pm",
+      "venue": "Ten Trees Books, 29 Main St",
+      "town": "Natick",
+      "details": [
+        "Cost not listed"
+      ],
+      "links": [
+        [
+          "Link",
+          "https://tentreesbooks.com/event/2027-02-02/mahjong-ten-trees-books"
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "category": "Other",
+      "title": "Murder, Mystery & Three Courses: The Four Leaf Killer",
+      "date": "2027-01-07",
+      "time": "7-9pm",
+      "venue": "Lifted Rooftop (Omni Seaport), 450 Summer St",
+      "town": "Boston",
+      "cost": "$135.23 incl. three-course dinner; drinks extra",
+      "details": [
+        "Riddlesbrood interactive Irish comedy whodunit with audience participation"
+      ],
+      "links": [
+        [
+          "Tickets",
+          "https://www.eventbrite.com/e/murder-mystery-three-courses-an-irish-comedy-whodunit-at-omni-seaport-tickets-2003775732155"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/murder-mystery-three-courses-an-irish-comedy-whodunit"
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "category": "Other",
+      "title": "Sunday Line Dancing at Loretta's",
+      "date": "2026-12-20",
+      "time": "8-11pm",
+      "venue": "Loretta's Last Call, 1 Lansdowne St",
+      "town": "Boston",
+      "cost": "Free",
+      "details": [
+        "Weekly Sundays starting 12/20, with 603 Line Dancing"
+      ],
+      "links": [
+        [
+          "Organizer",
+          "https://www.lorettaslastcall.com/event/sunday-line-dancing/"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/sunday-line-dancing-at-loretta-s--36"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "category": "Other",
+      "title": "Line Dancing Thursday: Apres Ski (Line Dancing Queens)",
+      "date": "2027-01-21",
+      "time": "8:30-11pm",
+      "venue": "Urban Wild, 100-D Hood Park Dr",
+      "town": "Charlestown",
+      "cost": "$5 at the door",
+      "details": [
+        "21+, online waiver required",
+        "Three beginner lessons 8:30-9pm, then open dancing with two more lessons"
+      ],
+      "links": [
+        [
+          "Organizer",
+          "https://linedancingqueens.com"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/line-dancing-thursday-apres-ski"
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "category": "Other",
+      "title": "Watercolor Holiday Cards Workshop",
+      "date": "2026-12-20",
+      "time": "5:30-7:30pm",
+      "venue": "The Boston Figure, 285 Washington St",
+      "town": "Somerville",
+      "cost": "$50 (25% off for members)",
+      "details": [
+        "All levels, materials provided"
+      ],
+      "links": [
+        [
+          "Booking",
+          "https://www.wellnessliving.com/rs/event/boston_figurative_art_center?k_class=994900&k_class_tab=75562"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/watercolor-holiday-cards-workshopp"
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "category": "Other",
+      "title": "Nordic Knit & Craft Gathering",
+      "date": "2027-01-09",
+      "time": "10am-12pm (drop in)",
+      "venue": "Scandinavian Cultural Center & Library, 206 Waltham St",
+      "town": "West Newton",
+      "cost": "Free; register on Eventbrite",
+      "details": [
+        "Monthly, 2nd Saturdays; bring your own project"
+      ],
+      "links": [
+        [
+          "Organizer",
+          "https://scandicenter.org/event/nordic-knit-craft-gathering-2/"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/nordic-knit-craft-gathering--11"
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "category": "Other",
+      "title": "Botanical Impressions in Clay",
+      "date": "2027-01-21",
+      "time": "10am-12pm",
+      "venue": "Mass Audubon Habitat Education Center, 10 Juniper Rd",
+      "town": "Belmont",
+      "cost": "$20 members, $25 nonmembers",
+      "details": [
+        "Winter tree ID walk, then press plant material into clay tiles"
+      ],
+      "links": [
+        [
+          "Organizer",
+          "https://www.massaudubon.org/programs/habitat/104655-botanical-impressions-in-clay"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/botanical-impressions-in-clay"
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "category": "Other",
+      "title": "The Hunger (1983)",
+      "date": "2027-01-08",
+      "time": "9pm (also Sat 1/9 3pm)",
+      "venue": "Brattle Theatre, 40 Brattle St",
+      "town": "Cambridge",
+      "details": [
+        "David Bowie 80th birthday double feature with The Man Who Fell to Earth",
+        "Cult horror on the big screen"
+      ],
+      "links": [
+        [
+          "Link",
+          "https://brattlefilm.org/movies/the-hunger/"
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "category": "Other",
+      "title": "The Thin Blue Line",
+      "date": "2027-01-11",
+      "time": "4pm and 6:15pm",
+      "venue": "Brattle Theatre, 40 Brattle St",
+      "town": "Cambridge",
+      "details": [
+        "Errol Morris true-crime documentary"
+      ],
+      "links": [
+        [
+          "Link",
+          "https://brattlefilm.org/movies/the-thin-blue-line/"
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "category": "Other",
+      "title": "The Host (2006, 4K restoration)",
+      "date": "2027-01-15",
+      "time": "4:30pm and 8:30-9:30pm shows",
+      "venue": "Brattle Theatre, 40 Brattle St",
+      "town": "Cambridge",
+      "details": [
+        "Runs Fri 1/15 to Mon 1/18; skip the one 10:15pm show",
+        "Creature-feature horror restoration"
+      ],
+      "links": [
+        [
+          "Link",
+          "https://brattlefilm.org/movies/the-host/"
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "category": "Lectures",
+      "title": "Mass General History: Two Centuries in 45 Minutes",
+      "date": "2027-02-17",
+      "time": "11-11:45am",
+      "venue": "Massachusetts General Hospital, 55 Fruit St",
+      "town": "Boston",
+      "cost": "Free",
+      "details": [
+        "Docent-led tour incl. the Ether Dome; registration required, max 25",
+        "Meet at the small info desk by Coffee Central",
+        "The 1/22 and 2/5 tours are already on Of Interest"
+      ],
+      "links": [
+        [
+          "Register",
+          "https://www.eventbrite.com/e/mass-general-history-two-centuries-in-45-minutes-tickets-2006063823899"
+        ],
+        [
+          "Russell Museum events",
+          "https://www.eventbrite.com/o/paul-s-russell-md-museum-of-medical-history-and-innovation-at-massachusetts-general-hospital-7583611265"
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "category": "Games",
+      "title": "A Winter Wonderland Mahj & Mingle (The Bird Bam Edit)",
+      "date": "2027-01-06",
+      "time": "6:45-9pm",
+      "venue": "Cafe Landwer, 383 Chestnut Hill Ave",
+      "town": "Brighton",
+      "cost": "Prices on Eventbrite; no refunds",
+      "details": [
+        "Tiers: Learn to Play (beginners) and Social/Open Play",
+        "Light bites included; tables switch after the first hour",
+        "Bring a 2026 NMJL card (a few to borrow or buy)"
+      ],
+      "links": [
+        [
+          "Tickets",
+          "https://www.eventbrite.com/e/a-winter-wonderland-mahj-mingle-by-the-bird-bam-edit-tickets-2007192662285"
+        ],
+        [
+          "Bird Bam Edit events",
+          "https://www.eventbrite.com/o/the-bird-bam-edit-121215849659"
+        ]
+      ]
+    },
+    {
+      "n": 17,
+      "category": "Games",
+      "title": "A Winter Wonderland Midday Mahjong (The Bird Bam Edit)",
+      "date": "2027-01-14",
+      "time": "12-2pm",
+      "venue": "Fiorella's Trattoria, 575 Washington St",
+      "town": "Wellesley",
+      "cost": "Prices on Eventbrite; no refunds",
+      "details": [
+        "Tiers: Learn to Play and Social Play",
+        "Small prizes for certain hands; arrive 10 min early to order food",
+        "Bring a 2026 NMJL card (a few to borrow or buy)"
+      ],
+      "links": [
+        [
+          "Tickets",
+          "https://www.eventbrite.com/e/a-winter-wonderland-midday-mahjong-by-the-bird-bam-edit-tickets-2007191852864"
+        ],
+        [
+          "Bird Bam Edit events",
+          "https://www.eventbrite.com/o/the-bird-bam-edit-121215849659"
+        ]
+      ]
+    },
+    {
+      "n": 18,
+      "category": "Games",
+      "title": "Puzzle Race @ PKL",
+      "date": "2027-01-17",
+      "time": "3-6pm",
+      "venue": "PKL, 64 C St",
+      "town": "South Boston",
+      "cost": "$40 per team (up to 4)",
+      "details": [
+        "Teams race to finish the same jigsaw; winners get a prize and everyone keeps their puzzle"
+      ],
+      "links": [
+        [
+          "Tickets",
+          "https://www.eventbrite.com/e/puzzle-race-pkl-tickets-2006812524282"
+        ],
+        [
+          "Listing",
+          "https://www.thebostoncalendar.com/events/puzzle-race-pkl--2"
+        ]
+      ]
+    }
+  ]
 }

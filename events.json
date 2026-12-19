@@ -1,405 +1,677 @@
 {
-  "runDate": "2026-12-18",
+  "runDate": "2026-12-19",
   "items": [
     {
       "n": 1,
-      "category": "Lectures",
-      "title": "Astronomy on Tap Boston: 10th Anniversary",
-      "date": "2027-01-30",
-      "time": "6pm",
-      "venue": "Lamplighter CX",
-      "town": "Cambridge",
+      "category": "Books & author events",
+      "title": "Lantern Reads Book Group: The Less Dead",
+      "date": "2027-01-07",
+      "time": "6:00 PM",
+      "venue": "Boston Public Library, Central Library",
+      "town": "Boston",
       "cost": "Free",
       "details": [
-        "Free space-science talks plus trivia, marking 10 years of the series",
-        "(end time not listed)"
+        "Dark-reads book discussion"
       ],
       "links": [
         [
-          "Link",
-          "https://astronomyontap.org/locations/boston-ma/"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6aee191e9dbc2b002c93d186"
         ]
       ]
     },
     {
       "n": 2,
-      "category": "Lectures",
-      "title": "National Geographic Live: Earth After Dark (Babak Tafreshi)",
-      "date": "2027-01-17",
-      "time": "3-5pm",
-      "venue": "Shalin Liu Performance Center, 37 Main St",
-      "town": "Rockport",
-      "cost": "$32",
+      "category": "Books & author events",
+      "title": "Short Story Social Club: Boston Noir",
+      "date": "2027-01-13",
+      "time": "2:30 PM",
+      "venue": "Boston Public Library, Central Library",
+      "town": "Boston",
+      "cost": "Free",
       "details": [
-        "Science and night-sky talk by a night-sky photographer"
+        "Boston crime-fiction discussion; repeats Feb 10 and Mar 10"
       ],
       "links": [
         [
-          "Tickets",
-          "https://eventvesta.com/events/160381/t/tickets"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/national-geographic-live-earth-after-dark"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6b1ab567c3c08a00336af8e0"
         ]
       ]
     },
     {
       "n": 3,
-      "category": "Lectures",
-      "title": "Jeff Belanger: The Dead of Winter",
-      "date": "2027-01-13",
-      "time": "6-7:30pm",
-      "venue": "Millbury Public Library, 128 Elm St",
-      "town": "Millbury",
+      "category": "Books & author events",
+      "title": "Point of View Book Discussion: The Color of Law",
+      "date": "2027-01-20",
+      "time": "2:30 PM",
+      "venue": "Boston Public Library, Central Library",
+      "town": "Boston",
       "cost": "Free",
       "details": [
-        "New England ghosts and legends",
-        "Other dates: Fall River Public Library Wed 1/20, 6-7:30pm; Lunenburg Public Library Thu 2/11, 6:30-8pm; Wicked Strange New England at Townsend Public Library Tue 1/19, 6:30-8pm"
+        "History of housing segregation"
       ],
       "links": [
         [
-          "Link",
-          "https://jeffbelanger.com/event/the-dead-of-winter-with-jeff-belanger-at-the-millbury-public-library/"
-        ],
-        [
-          "All dates",
-          "https://jeffbelanger.com/events/tag/massachusetts/list"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6adb7f4e377296003a4e1462"
         ]
       ]
     },
     {
       "n": 4,
-      "category": "Games",
-      "title": "Watson Adventures: Murder at the Art Museum Scavenger Hunt",
-      "date": "2027-01-09",
-      "time": "2-4:30pm",
-      "venue": "Museum of Fine Arts, 465 Huntington Ave",
+      "category": "Books & author events",
+      "title": "Author Talk: Rob Quinn, On the Other Side of the Street",
+      "date": "2027-01-28",
+      "time": "6:00 PM",
+      "venue": "Boston Public Library, Hyde Park Branch",
       "town": "Boston",
-      "cost": "$19 plus museum admission",
+      "cost": "Free (registration required)",
       "details": [
-        "Adults; buy in advance",
-        "Murder-mystery hunt through the MFA galleries"
+        "HIV memoir author talk"
       ],
       "links": [
         [
-          "Organizer",
-          "https://watsonadventures.com/hunt/the-mfa-murder-scavenger-hunt-boston/"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/watson-adventures-murder-at-the-art-museum-scavenger-hunt--8"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6abbc1e3ebad22004541bd03"
         ]
       ]
     },
     {
       "n": 5,
-      "category": "Games",
-      "title": "Mahjong @ Ten Trees Books",
-      "date": "2027-02-02",
-      "time": "10:30am-12:30pm",
-      "venue": "Ten Trees Books, 29 Main St",
-      "town": "Natick",
+      "category": "Books & author events",
+      "title": "Valentine's Author Talk & Tea with Joy Winkie Viola",
+      "date": "2027-02-07",
+      "time": "2:00 PM",
+      "venue": "Grout-Heard House (Wayland Museum)",
+      "town": "Wayland",
       "details": [
-        "Cost not listed"
+        "Local historical society author talk, close to home; snow date Feb 21"
       ],
       "links": [
         [
-          "Link",
-          "https://tentreesbooks.com/event/2027-02-02/mahjong-ten-trees-books"
+          "Wayland Museum programs",
+          "https://www.waylandmuseum.org/programs/"
         ]
       ]
     },
     {
       "n": 6,
-      "category": "Other",
-      "title": "Murder, Mystery & Three Courses: The Four Leaf Killer",
-      "date": "2027-01-07",
-      "time": "7-9pm",
-      "venue": "Lifted Rooftop (Omni Seaport), 450 Summer St",
+      "category": "Lectures",
+      "title": "First Night: Special Collections Open House",
+      "date": "2026-12-31",
+      "time": "12:00 PM",
+      "venue": "Boston Public Library, Central Library",
       "town": "Boston",
-      "cost": "$135.23 incl. three-course dinner; drinks extra",
+      "cost": "Free",
       "details": [
-        "Riddlesbrood interactive Irish comedy whodunit with audience participation"
+        "Behind-the-scenes look at rare books and collections"
       ],
       "links": [
         [
-          "Tickets",
-          "https://www.eventbrite.com/e/murder-mystery-three-courses-an-irish-comedy-whodunit-at-omni-seaport-tickets-2003775732155"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/murder-mystery-three-courses-an-irish-comedy-whodunit"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6adfab3f035faf0033df24dc"
         ]
       ]
     },
     {
       "n": 7,
-      "category": "Other",
-      "title": "Sunday Line Dancing at Loretta's",
-      "date": "2026-12-20",
-      "time": "8-11pm",
-      "venue": "Loretta's Last Call, 1 Lansdowne St",
+      "category": "Lectures",
+      "title": "Special Collections: Classic Studies Open House",
+      "date": "2027-01-08",
+      "time": "2:00 PM",
+      "venue": "Boston Public Library, Central Library",
       "town": "Boston",
       "cost": "Free",
       "details": [
-        "Weekly Sundays starting 12/20, with 603 Line Dancing"
+        "Rare classical materials on display"
       ],
       "links": [
         [
-          "Organizer",
-          "https://www.lorettaslastcall.com/event/sunday-line-dancing/"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/sunday-line-dancing-at-loretta-s--36"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6b104c1d7716d90049f1af28"
         ]
       ]
     },
     {
       "n": 8,
-      "category": "Other",
-      "title": "Line Dancing Thursday: Apres Ski (Line Dancing Queens)",
-      "date": "2027-01-21",
-      "time": "8:30-11pm",
-      "venue": "Urban Wild, 100-D Hood Park Dr",
-      "town": "Charlestown",
-      "cost": "$5 at the door",
+      "category": "Lectures",
+      "title": "Handwriting the Constitution",
+      "date": "2027-01-26",
+      "time": "2:00 PM",
+      "venue": "Boston Public Library, Central Library",
+      "town": "Boston",
+      "cost": "Free",
       "details": [
-        "21+, online waiver required",
-        "Three beginner lessons 8:30-9pm, then open dancing with two more lessons"
+        "Hands-on founding-document history"
       ],
       "links": [
         [
-          "Organizer",
-          "https://linedancingqueens.com"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/line-dancing-thursday-apres-ski"
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6a85e4c8bf1aec09082bb467"
         ]
       ]
     },
     {
       "n": 9,
-      "category": "Other",
-      "title": "Watercolor Holiday Cards Workshop",
-      "date": "2026-12-20",
-      "time": "5:30-7:30pm",
-      "venue": "The Boston Figure, 285 Washington St",
+      "category": "Games",
+      "title": "Indie Trivia (weekly Tuesdays)",
+      "date": "2026-12-29",
+      "time": "8:00 PM",
+      "venue": "Aeronaut Brewing",
       "town": "Somerville",
-      "cost": "$50 (25% off for members)",
+      "cost": "Free",
       "details": [
-        "All levels, materials provided"
+        "Weekly brewery trivia night"
       ],
       "links": [
         [
-          "Booking",
-          "https://www.wellnessliving.com/rs/event/boston_figurative_art_center?k_class=994900&k_class_tab=75562"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/watercolor-holiday-cards-workshopp"
+          "The Boston Calendar",
+          "https://www.thebostoncalendar.com/events/indie-trivia-at-aeronaut-brewing-co--440"
         ]
       ]
     },
     {
       "n": 10,
-      "category": "Other",
-      "title": "Nordic Knit & Craft Gathering",
-      "date": "2027-01-09",
-      "time": "10am-12pm (drop in)",
-      "venue": "Scandinavian Cultural Center & Library, 206 Waltham St",
-      "town": "West Newton",
-      "cost": "Free; register on Eventbrite",
+      "category": "Games",
+      "title": "Big Ducking Bananagrams Tournament",
+      "date": "2027-01-04",
+      "time": "7:00 PM",
+      "venue": "Aeronaut Brewing",
+      "town": "Somerville",
+      "cost": "Free",
       "details": [
-        "Monthly, 2nd Saturdays; bring your own project"
+        "Word-game tournament (new date)"
       ],
       "links": [
         [
-          "Organizer",
-          "https://scandicenter.org/event/nordic-knit-craft-gathering-2/"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/nordic-knit-craft-gathering--11"
+          "The Boston Calendar",
+          "https://www.thebostoncalendar.com/events/big-ducking-bananagrams-tournament-at-aeronaut--10"
         ]
       ]
     },
     {
       "n": 11,
-      "category": "Other",
-      "title": "Botanical Impressions in Clay",
-      "date": "2027-01-21",
-      "time": "10am-12pm",
-      "venue": "Mass Audubon Habitat Education Center, 10 Juniper Rd",
-      "town": "Belmont",
-      "cost": "$20 members, $25 nonmembers",
+      "category": "Games",
+      "title": "Winterlicious Mahjong: A Taste of Westborough (open play series)",
+      "date": "2027-01-05",
+      "venue": "Rancho Alegre (Jan 5), Cold Harbor Brewing (Jan 12), Sachi (Jan 19)",
+      "town": "Westborough",
       "details": [
-        "Winter tree ID walk, then press plant material into clay tiles"
+        "MetroWest mahjong series close to home",
+        "(time and price not listed)"
       ],
       "links": [
         [
-          "Organizer",
-          "https://www.massaudubon.org/programs/habitat/104655-botanical-impressions-in-clay"
-        ],
-        [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/botanical-impressions-in-clay"
+          "Eventbrite",
+          "https://www.eventbrite.com/cc/winterlicious-mahjong-a-taste-of-westborough-4891730"
         ]
       ]
     },
     {
       "n": 12,
-      "category": "Other",
-      "title": "The Hunger (1983)",
-      "date": "2027-01-08",
-      "time": "9pm (also Sat 1/9 3pm)",
-      "venue": "Brattle Theatre, 40 Brattle St",
+      "category": "Games",
+      "title": "Drop-In Chess",
+      "date": "2027-01-09",
+      "time": "11:00 AM",
+      "venue": "MIT Museum",
       "town": "Cambridge",
       "details": [
-        "David Bowie 80th birthday double feature with The Man Who Fell to Earth",
-        "Cult horror on the big screen"
+        "Casual game at a museum"
       ],
       "links": [
         [
-          "Link",
-          "https://brattlefilm.org/movies/the-hunger/"
+          "MIT calendar",
+          "https://calendar.mit.edu/event/mit-museum-drop-in-chess"
         ]
       ]
     },
     {
       "n": 13,
-      "category": "Other",
-      "title": "The Thin Blue Line",
-      "date": "2027-01-11",
-      "time": "4pm and 6:15pm",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "town": "Cambridge",
+      "category": "Games",
+      "title": "Mahjong Night (So Bam Fun)",
+      "date": "2027-01-13",
+      "time": "6:00 PM",
+      "venue": "High Street Place",
+      "town": "Boston",
+      "cost": "$25 open play / $50 beginner lesson",
       "details": [
-        "Errol Morris true-crime documentary"
+        "Mahjong lesson or open play"
       ],
       "links": [
         [
-          "Link",
-          "https://brattlefilm.org/movies/the-thin-blue-line/"
+          "Listing (Oazis)",
+          "https://oazis.app/evenements/mahjong-night-boston"
         ]
       ]
     },
     {
       "n": 14,
-      "category": "Other",
-      "title": "The Host (2006, 4K restoration)",
-      "date": "2027-01-15",
-      "time": "4:30pm and 8:30-9:30pm shows",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "town": "Cambridge",
+      "category": "Games",
+      "title": "Beginner Mah Jongg (8 Saturdays; no class Feb 13 or 20)",
+      "date": "2027-01-16",
+      "time": "10:00 AM",
+      "venue": "JCC Greater Boston",
+      "town": "Newton",
       "details": [
-        "Runs Fri 1/15 to Mon 1/18; skip the one 10:15pm show",
-        "Creature-feature horror restoration"
+        "Structured beginner course; NMJL card required",
+        "(fee not listed)"
       ],
       "links": [
         [
-          "Link",
-          "https://brattlefilm.org/movies/the-host/"
+          "JCC event",
+          "https://www.bostonjcc.org/calendar/beginner-mah-jongg-saturday-day-2/2027-01-16/"
         ]
       ]
     },
     {
       "n": 15,
-      "category": "Lectures",
-      "title": "Mass General History: Two Centuries in 45 Minutes",
-      "date": "2027-02-17",
-      "time": "11-11:45am",
-      "venue": "Massachusetts General Hospital, 55 Fruit St",
-      "town": "Boston",
-      "cost": "Free",
+      "category": "Games",
+      "title": "Winter 6-Week Mahjong League (Thursdays)",
+      "date": "2027-02-04",
+      "time": "6:00 PM",
+      "venue": "Hopkinton Country Club",
+      "town": "Hopkinton",
       "details": [
-        "Docent-led tour incl. the Ether Dome; registration required, max 25",
-        "Meet at the small info desk by Coffee Central",
-        "The 1/22 and 2/5 tours are already on Of Interest"
+        "MetroWest mahjong league, close by",
+        "(price not listed)"
       ],
       "links": [
         [
-          "Register",
-          "https://www.eventbrite.com/e/mass-general-history-two-centuries-in-45-minutes-tickets-2006063823899"
-        ],
-        [
-          "Russell Museum events",
-          "https://www.eventbrite.com/o/paul-s-russell-md-museum-of-medical-history-and-innovation-at-massachusetts-general-hospital-7583611265"
+          "Eventbrite",
+          "https://www.eventbrite.com/e/2004204617964"
         ]
       ]
     },
     {
       "n": 16,
       "category": "Games",
-      "title": "A Winter Wonderland Mahj & Mingle (The Bird Bam Edit)",
-      "date": "2027-01-06",
-      "time": "6:45-9pm",
-      "venue": "Cafe Landwer, 383 Chestnut Hill Ave",
-      "town": "Brighton",
-      "cost": "Prices on Eventbrite; no refunds",
+      "title": "Mah Jongg Invitational (Temple HBT fundraiser)",
+      "date": "2027-02-14",
+      "time": "9:30 AM (half-day social play 12:30-4:30)",
+      "venue": "Temple HBT (address not confirmed)",
+      "town": "West Roxbury",
+      "cost": "$85 early bird through Jan 17, then $95",
       "details": [
-        "Tiers: Learn to Play (beginners) and Social/Open Play",
-        "Light bites included; tables switch after the first hour",
-        "Bring a 2026 NMJL card (a few to borrow or buy)"
+        "All-day mahjong tournament"
       ],
       "links": [
         [
-          "Tickets",
-          "https://www.eventbrite.com/e/a-winter-wonderland-mahj-mingle-by-the-bird-bam-edit-tickets-2007192662285"
-        ],
-        [
-          "Bird Bam Edit events",
-          "https://www.eventbrite.com/o/the-bird-bam-edit-121215849659"
+          "Listing (AllEvents)",
+          "https://allevents.in/boston/mah-jongg-invitational/200031065389045"
         ]
       ]
     },
     {
       "n": 17,
       "category": "Games",
-      "title": "A Winter Wonderland Midday Mahjong (The Bird Bam Edit)",
-      "date": "2027-01-14",
-      "time": "12-2pm",
-      "venue": "Fiorella's Trattoria, 575 Washington St",
-      "town": "Wellesley",
-      "cost": "Prices on Eventbrite; no refunds",
+      "title": "Mahjongg Afternoon",
+      "date": "2027-02-28",
+      "time": "3:00 PM",
+      "venue": "Wayland Museum (location not listed)",
+      "town": "Wayland",
+      "cost": "Tickets coming soon",
       "details": [
-        "Tiers: Learn to Play and Social Play",
-        "Small prizes for certain hands; arrive 10 min early to order food",
-        "Bring a 2026 NMJL card (a few to borrow or buy)"
+        "Local history-society mahjong afternoon"
       ],
       "links": [
         [
-          "Tickets",
-          "https://www.eventbrite.com/e/a-winter-wonderland-midday-mahjong-by-the-bird-bam-edit-tickets-2007191852864"
-        ],
-        [
-          "Bird Bam Edit events",
-          "https://www.eventbrite.com/o/the-bird-bam-edit-121215849659"
+          "Wayland Museum programs",
+          "https://www.waylandmuseum.org/programs/"
         ]
       ]
     },
     {
       "n": 18,
-      "category": "Games",
-      "title": "Puzzle Race @ PKL",
-      "date": "2027-01-17",
-      "time": "3-6pm",
-      "venue": "PKL, 64 C St",
-      "town": "South Boston",
-      "cost": "$40 per team (up to 4)",
+      "category": "Outdoors/wildlife",
+      "title": "First Day Hike (Wayland Museum)",
+      "date": "2027-01-01",
+      "time": "11:00 AM",
+      "venue": "Wayland Museum, 12 Cochituate Rd",
+      "town": "Wayland",
+      "cost": "Free",
       "details": [
-        "Teams race to finish the same jigsaw; winners get a prize and everyone keeps their puzzle"
+        "New Year's Day historical society hike near home"
       ],
       "links": [
         [
-          "Tickets",
-          "https://www.eventbrite.com/e/puzzle-race-pkl-tickets-2006812524282"
-        ],
+          "Eventbrite",
+          "https://firstdayhike27.eventbrite.com"
+        ]
+      ]
+    },
+    {
+      "n": 19,
+      "category": "Outdoors/wildlife",
+      "title": "Owl Prowl (adults)",
+      "date": "2027-01-15",
+      "time": "6:00 PM",
+      "venue": "Mass Audubon Broadmoor Wildlife Sanctuary",
+      "town": "Natick",
+      "cost": "$22 members / $26 nonmembers",
+      "details": [
+        "Night owl walk close to home"
+      ],
+      "links": [
         [
-          "Listing",
-          "https://www.thebostoncalendar.com/events/puzzle-race-pkl--2"
+          "Mass Audubon",
+          "https://www.massaudubon.org/programs/broadmoor/104544-owl-prowl"
+        ]
+      ]
+    },
+    {
+      "n": 20,
+      "category": "Outdoors/wildlife",
+      "title": "Owl Prowl (adults)",
+      "date": "2027-02-06",
+      "time": "6:00 PM",
+      "venue": "Mass Audubon Broadmoor Wildlife Sanctuary",
+      "town": "Natick",
+      "cost": "$22 members / $26 nonmembers",
+      "details": [
+        "Night owl walk close to home"
+      ],
+      "links": [
+        [
+          "Mass Audubon",
+          "https://www.massaudubon.org/programs/broadmoor/104573-owl-prowl"
+        ]
+      ]
+    },
+    {
+      "n": 21,
+      "category": "Other",
+      "title": "Craft and Chat: New Year's Resolution Edition",
+      "date": "2026-12-29",
+      "time": "12:00 PM",
+      "venue": "Boston Public Library, Central Library (Kirstein)",
+      "town": "Boston",
+      "cost": "Free",
+      "details": [
+        "Casual library craft meetup"
+      ],
+      "links": [
+        [
+          "BPL event",
+          "https://bpl.bibliocommons.com/v2/events/6b05d81789591f003acc882b"
+        ]
+      ]
+    },
+    {
+      "n": 22,
+      "category": "Other",
+      "title": "New Year's Day Marx Brothers Marathon",
+      "date": "2027-01-01",
+      "venue": "Brattle Theatre",
+      "town": "Cambridge",
+      "details": [
+        "One-day repertory film marathon",
+        "(time not posted yet)"
+      ],
+      "links": [
+        [
+          "Brattle",
+          "https://brattlefilm.org/film-series/new-years-day-marx-brothers-marathon/"
+        ]
+      ]
+    },
+    {
+      "n": 23,
+      "category": "Other",
+      "title": "Antique Show and Sale",
+      "date": "2027-01-03",
+      "time": "10:00 AM",
+      "venue": "Boxborough Regency Hotel",
+      "town": "Boxborough",
+      "cost": "$10",
+      "details": [
+        "Antiques show near MetroWest; also Mar 14"
+      ],
+      "links": [
+        [
+          "The Boston Calendar",
+          "https://www.thebostoncalendar.com/events/antique-show-and-sale--10"
+        ]
+      ]
+    },
+    {
+      "n": 24,
+      "category": "Other",
+      "title": "Discover Mount Auburn Walking Tour",
+      "date": "2027-01-09",
+      "time": "1:00 PM",
+      "venue": "Mount Auburn Cemetery",
+      "town": "Cambridge",
+      "details": [
+        "Historic cemetery tour; repeats Feb 6 and Mar 6"
+      ],
+      "links": [
+        [
+          "Mount Auburn",
+          "https://mountauburn.org/event/discover-mount-auburn-walking-tour-6/2027-01-09/"
+        ]
+      ]
+    },
+    {
+      "n": 25,
+      "category": "Other",
+      "title": "Intro to Printmaking (5 Mondays through Feb 15, ages 16+)",
+      "date": "2027-01-11",
+      "venue": "Brookline Arts Center",
+      "town": "Brookline",
+      "cost": "$345",
+      "details": [
+        "Adult printmaking short course",
+        "(time not listed)"
+      ],
+      "links": [
+        [
+          "Registration (Active)",
+          "https://www.active.com/brookline-ma/parenting-and-family/classes/intro-to-printmaking-short-session-2027"
+        ]
+      ]
+    },
+    {
+      "n": 26,
+      "category": "Other",
+      "title": "Queer Movie & Crafternoon (TQNC)",
+      "date": "2027-01-23",
+      "time": "1:00 PM",
+      "venue": "Boston Public Library, North End Branch",
+      "town": "Boston",
+      "details": [
+        "Queer film plus crafting"
+      ],
+      "links": [
+        [
+          "TQNC",
+          "https://www.tqnc.org/events/queer-movie-crafternoon"
+        ]
+      ]
+    },
+    {
+      "n": 27,
+      "category": "Other",
+      "title": "Laughing in the Graveyard: Writing through Grief and Loss",
+      "date": "2027-01-24",
+      "time": "1:00 PM",
+      "venue": "Mount Auburn Cemetery",
+      "town": "Cambridge",
+      "details": [
+        "Death-positive writing workshop in a cemetery"
+      ],
+      "links": [
+        [
+          "Mount Auburn",
+          "https://mountauburn.org/event/https-www-eventbrite-com-e-laughing-in-the-graveyard-writing-through-grief-and-loss-tickets-2004587052837affoddtdtcreator/"
+        ]
+      ]
+    },
+    {
+      "n": 28,
+      "category": "Other",
+      "title": "The Alchemy of Silk (silk scarf dyeing)",
+      "date": "2027-01-24",
+      "time": "1:00 PM",
+      "venue": "Eliot School",
+      "town": "Jamaica Plain",
+      "cost": "$140",
+      "details": [
+        "One-day fiber arts workshop"
+      ],
+      "links": [
+        [
+          "Eliot School",
+          "https://eliotschool.org/classes/alchemy-silk-color-gesture-chance-1w27-0"
+        ]
+      ]
+    },
+    {
+      "n": 29,
+      "category": "Other",
+      "title": "Sew Gay Club (TQNC)",
+      "date": "2027-01-27",
+      "time": "6:00 PM",
+      "venue": "Medford Public Library",
+      "town": "Medford",
+      "details": [
+        "Queer sewing social"
+      ],
+      "links": [
+        [
+          "TQNC",
+          "https://www.tqnc.org/events/sew-gay-club-z6r4c-hyd6j-r9ynr-28zlr-49xbc-87nd8-zmszd-jmeng-3h7m9-cwgk3-z5nsr"
+        ]
+      ]
+    },
+    {
+      "n": 30,
+      "category": "Other",
+      "title": "Intro to Puppet Making",
+      "date": "2027-02-09",
+      "time": "6:00 PM",
+      "venue": "Artisan's Asylum",
+      "town": "Allston",
+      "cost": "from $0",
+      "details": [
+        "Quirky makerspace craft class"
+      ],
+      "links": [
+        [
+          "Eventbrite",
+          "https://www.eventbrite.com/e/intro-to-puppet-making-tickets-2003416377315"
+        ]
+      ]
+    },
+    {
+      "n": 31,
+      "category": "Other",
+      "title": "Winter at Mount Auburn: A Walking Tour",
+      "date": "2027-02-13",
+      "time": "1:00 PM",
+      "venue": "Mount Auburn Cemetery",
+      "town": "Cambridge",
+      "details": [
+        "Winter cemetery history walk"
+      ],
+      "links": [
+        [
+          "Mount Auburn",
+          "https://mountauburn.org/event/winter-at-mount-auburn-a-walking-tour/"
+        ]
+      ]
+    },
+    {
+      "n": 32,
+      "category": "Other",
+      "title": "Turkish Paper Marbling",
+      "date": "2027-02-28",
+      "time": "10:00 AM",
+      "venue": "Eliot School",
+      "town": "Jamaica Plain",
+      "cost": "$175 + $30 materials",
+      "details": [
+        "Book-arts paper craft"
+      ],
+      "links": [
+        [
+          "Eliot School",
+          "https://eliotschool.org/classes/turkish-paper-marbling-1w27"
+        ]
+      ]
+    },
+    {
+      "n": 33,
+      "category": "Other",
+      "title": "Intro to Lino-Cut Printmaking (4 Thursdays)",
+      "date": "2027-03-04",
+      "time": "6:30 PM",
+      "venue": "Eliot School",
+      "town": "Jamaica Plain",
+      "cost": "$240",
+      "details": [
+        "Evening printmaking series"
+      ],
+      "links": [
+        [
+          "Eliot School",
+          "https://eliotschool.org/classes/intro-lino-cut-printmaking-1w27"
+        ]
+      ]
+    },
+    {
+      "n": 34,
+      "category": "Other",
+      "title": "Weave a Tapestry Wall-Hanging",
+      "date": "2027-03-07",
+      "time": "10:00 AM",
+      "venue": "Eliot School",
+      "town": "Jamaica Plain",
+      "cost": "$250 + $20 materials",
+      "details": [
+        "Fiber arts day workshop; 2 spots left when checked"
+      ],
+      "links": [
+        [
+          "Eliot School",
+          "https://eliotschool.org/classes/weave-tapestry-wall-hanging-1w27"
+        ]
+      ]
+    },
+    {
+      "n": 35,
+      "category": "Other",
+      "title": "Paste Paper Surface Decoration",
+      "date": "2027-03-14",
+      "time": "10:00 AM",
+      "venue": "Eliot School",
+      "town": "Jamaica Plain",
+      "cost": "$165 + $30 materials",
+      "details": [
+        "Bookbinding-adjacent paper craft"
+      ],
+      "links": [
+        [
+          "Eliot School",
+          "https://eliotschool.org/classes/paste-paper-surface-decoration-1w27"
+        ]
+      ]
+    },
+    {
+      "n": 36,
+      "category": "Other",
+      "title": "Death Cafe",
+      "date": "2027-03-19",
+      "time": "6:00 PM",
+      "venue": "Mount Auburn Cemetery",
+      "town": "Cambridge",
+      "details": [
+        "Morbid-curiosity conversation about mortality"
+      ],
+      "links": [
+        [
+          "Mount Auburn",
+          "https://mountauburn.org/event/death-cafe-2/2027-03-19/"
         ]
       ]
     }

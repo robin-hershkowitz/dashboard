@@ -1,4 +1,61 @@
 {
   "runDate": "2026-12-20",
-  "items": []
+  "items": [
+    {
+      "n": 1,
+      "category": "Fishing",
+      "title": "Fly Tying Class: Introductory / Beginner (Fly Tier's Boot Camp)",
+      "date": "2027-04-17",
+      "time": "11:00am-4:00pm",
+      "venue": "Stone River Outfitters",
+      "town": "Amherst, NH",
+      "cost": "$75",
+      "details": [
+        "About 1 hr 10 min drive from Framingham",
+        "No experience needed (age 12+); materials provided; bring a vise/tools or use theirs",
+        "No license needed to tie flies",
+        "No calendar conflicts",
+        "Registration open (add to cart); max 10, seat count not shown; call (603) 472-3191"
+      ],
+      "links": [
+        ["Register / event page", "https://www.stoneriveroutfitters.com/classes-events/fly-tying-class-introductory-beginner-041727.html"]
+      ]
+    },
+    {
+      "n": 2,
+      "category": "Archery",
+      "title": "RI DEM Bowhunter Education In Person Certification",
+      "date": "2027-02-27",
+      "time": "8:00am-5:00pm",
+      "venue": "Tiverton Rod and Gun Club, 1529 Fish Rd.",
+      "town": "Tiverton, RI",
+      "cost": "Not listed",
+      "details": [
+        "About 1 hr 15 min drive from Framingham",
+        "No prerequisites stated; bring pen, snacks and drinks",
+        "Overlaps your MA Bowhunter Ed placeholder (Jan 23, Bourne); a backup if MA enrollment fills",
+        "Conflicts with SOLO Wilderness First Aid at UMass Lowell (Feb 27-28, on Of Interest)",
+        "Registration by Google Form; status not stated. Contact Derrick Foley, (508) 558-2920"
+      ],
+      "links": [
+        ["Register", "https://forms.gle/Rga1vbRJ9DgqoWLG6"],
+        ["Event page", "https://dem.ri.gov/events/bowhunter-education-person-certification-0"]
+      ]
+    },
+    {
+      "n": 3,
+      "category": "Outdoor skills",
+      "title": "Ample Access Outdoors Winter Hiking Academy 26-27",
+      "venue": "Ample Access Outdoors",
+      "town": "MA/NH",
+      "details": [
+        "Dates, times, cost and gear list not posted",
+        "Waitlist only"
+      ],
+      "links": [
+        ["Waitlist form", "https://forms.gle/dnMrKhT9jdZ7Y5Ge8"],
+        ["Event page", "https://linktr.ee/ampleaccessoutdoors"]
+      ]
+    }
+  ]
 }

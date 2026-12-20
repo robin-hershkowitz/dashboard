@@ -1,44 +1,4 @@
 {
-  "runDate": "2026-12-19",
-  "items": [
-    {
-      "n": 1,
-      "category": "Outdoor skills",
-      "title": "SOLO Wilderness First Responder (WFR), 8-day course",
-      "date": "2027-01-03",
-      "time": "Sun Jan 3 to Sun Jan 10 (daily hours not posted)",
-      "venue": "UMass Lowell Campus Recreation",
-      "town": "Lowell, MA",
-      "cost": "$825 public ($755 student); optional lodging $105",
-      "details": [
-        "About 45 min drive",
-        "No prior medical experience needed; 72+ hour course, 3-year certification",
-        "Conflicts: Jan 7 Artificial and Tackle Box book club; Jan 9 Pleasant Valley tracking and Open Range Night",
-        "Registration open (not marked full); deposit option expired Dec 2"
-      ],
-      "links": [
-        ["Register", "https://umlcampusrec.connect.uml.edu/Program/GetProgramDetails?courseId=cddfda88-15c3-49a3-a3d5-d8599ac2afbd"],
-        ["Event page", "https://www.uml.edu/campusrecreation/programs/outdoor-adventure/instructional-programs.aspx"]
-      ]
-    },
-    {
-      "n": 2,
-      "category": "Tracking & wildlife",
-      "title": "Mass Audubon Cape Cod Winter Weekend (birding trip)",
-      "date": "2027-01-09",
-      "time": "Sat Jan 9 to Sun Jan 10 (times not posted)",
-      "venue": "Departs Drumlin Farm; hotel and van included",
-      "town": "Lincoln, MA to Cape Cod",
-      "cost": "$675 adult member ($175 deposit)",
-      "details": [
-        "About 25 min drive to Drumlin Farm",
-        "No experience needed",
-        "Conflicts: Jan 9 Pleasant Valley tracking; Jan 10 Quest Archery drop-in",
-        "Status unclear: final payment was due Nov 13; register by phone 781-259-2128"
-      ],
-      "links": [
-        ["Event page", "https://www.massaudubon.org/programs/mass-audubon-education/104101-cape-cod-winter-weekend"]
-      ]
-    }
-  ]
+  "runDate": "2026-12-20",
+  "items": []
 }

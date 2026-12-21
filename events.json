@@ -628,6 +628,7 @@
       "town": "Cambridge",
       "cost": "Free",
       "details": [
+        "Before 7pm: starts at 6pm",
         "Bergman's Persona with discussion",
         "Why: special screening; details from a summary of the Brattle page, confirm"
       ],
@@ -647,6 +648,7 @@
       "venue": "Brattle Theatre, 40 Brattle St",
       "town": "Cambridge",
       "details": [
+        "No before-7pm option listed (9pm only)",
         "Why: horror",
         "Time from a summary of the Brattle page, confirm"
       ],
@@ -685,6 +687,7 @@
       "venue": "Brattle Theatre, 40 Brattle St",
       "town": "Cambridge",
       "details": [
+        "No before-7pm option listed (9pm only)",
         "Why: horror-leaning",
         "Time from a summary of the Brattle page, confirm"
       ],
@@ -704,6 +707,7 @@
       "venue": "Brattle Theatre, 40 Brattle St",
       "town": "Cambridge",
       "details": [
+        "Before-7pm option: 4pm show",
         "Why: horror",
         "Times from a summary of the Brattle page, confirm"
       ],

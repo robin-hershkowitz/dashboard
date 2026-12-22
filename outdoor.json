@@ -1,29 +1,29 @@
 {
-  "runDate": "2026-12-21",
+  "runDate": "2026-12-22",
   "items": [
     {
       "n": 1,
       "category": "Tracking & wildlife",
-      "title": "T-stop Trek: Winter Wildlife at Revere Beach (Mass Audubon)",
-      "date": "2026-12-27",
-      "time": "9:00-11:00am",
-      "venue": "Revere Beach MBTA Station",
-      "town": "Revere, MA",
-      "cost": "$10 member / $14 nonmember",
-      "details": ["About 45 min drive, or by T", "Adults; no experience listed as needed", "No license needed", "No calendar conflicts", "Registration status not confirmed"],
-      "links": [["Event page", "https://www.massaudubon.org/programs/magazine-beach/103911-t-stop-trek-winter-wildlife-at-revere-beach"]]
+      "title": "Winter Wildlife Walk (Mass Audubon Habitat)",
+      "date": "2027-01-09",
+      "time": "10:00-11:30am",
+      "venue": "Habitat Education Center and Wildlife Sanctuary",
+      "town": "Belmont, MA",
+      "cost": "$15 member / $18 nonmember",
+      "details": ["About 30 min drive", "No experience listed as needed", "May involve snowshoeing if 8+ inches of snow", "No license needed", "Conflicts: Wildlife Tracking for Beginners (Pleasant Valley) 1pm same day, and Book Processing 1pm", "Registration status not confirmed"],
+      "links": [["Event page", "https://www.massaudubon.org/programs/habitat/104648-winter-wildlife-walk"]]
     },
     {
       "n": 2,
       "category": "Tracking & wildlife",
-      "title": "New Year's Day Bird Walk (Mass Audubon)",
-      "date": "2027-01-01",
-      "time": "9:00am-12:00pm",
-      "venue": "Ipswich River Wildlife Sanctuary",
-      "town": "Topsfield, MA",
-      "cost": "$33 member / $39 nonmember",
-      "details": ["About 50 min drive", "Adults; no experience listed as needed", "No license needed", "Overlaps an 8am Of Interest reminder to register for NH ice fishing", "Registration status not confirmed; Joppa Flats Newburyport runs a similar walk 8:30-11:30am"],
-      "links": [["Event page", "https://www.massaudubon.org/programs/ipswich-river/104527-new-year-s-day-bird-walk"], ["Joppa Flats option", "https://www.massaudubon.org/programs/joppa-flats/104959-new-year-s-day-birdwatching"]]
+      "title": "A Nature Year at Habitat (Mass Audubon, monthly adult series)",
+      "date": "2027-01-06",
+      "time": "Wednesdays 10am-12pm (Jan 6, Feb 3, Mar 3, Apr 7)",
+      "venue": "Habitat Education Center and Wildlife Sanctuary",
+      "town": "Belmont, MA",
+      "cost": "Series $198 member / $240 nonmember",
+      "details": ["About 30 min drive", "Adults; no experience listed as needed; 90+ min on trails each session", "Feb 3 session is Winter Wildlife Tracking", "No license needed", "Conflicts: Feb 3 overlaps Tracking Mammals in Winter (Ipswich River) on Of Interest; Wednesday mornings may be work time", "Registration status not confirmed"],
+      "links": [["Event page", "https://www.massaudubon.org/programs/habitat/103252-a-nature-year-at-habitat"]]
     }
   ]
 }

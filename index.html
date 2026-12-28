@@ -1188,18 +1188,11 @@
   // where: Wide (plays most AMCs), Limited (may skip local AMCs), Event (one-off screening), or a streaming service.
   // Release types from the-numbers.com release schedule.
   const MOVIES = [
-    { title: 'Onslaught', date: '2026-12-22', where: 'Max', imdb: 'tt32268691' },
-    { title: 'The Angry Birds Movie 3', date: '2026-12-23', where: 'Wide', imdb: 'tt32557122' },
-    { title: 'The Further Mis-Adventures of Cliff Booth', date: '2026-12-23', where: 'Netflix', imdb: 'tt36408401' },
-    { title: 'King', date: '2026-12-24', where: 'Limited' },
-    { title: 'Werwulf', date: '2026-12-25', where: 'Wide', imdb: 'tt35514120' },
-    { title: 'Jumanji: Open World', date: '2026-12-25', where: 'Wide', imdb: 'tt26735127' },
-    { title: 'Mr. Irrelevant', date: '2026-12-25', where: 'Wide', imdb: 'tt30093348' },
-    { title: 'The Debut (goes wide)', date: '2026-12-25', where: 'Wide', imdb: 'tt34718200' },
-    { title: 'Artificial', date: '2026-12-25', where: 'Limited', imdb: 'tt37171180' },
-    { title: 'Look Back', date: '2026-12-30', where: 'Limited', imdb: 'tt31711040' },
+    { title: 'Look Back', date: '2026-12-30', where: 'Limited', imdb: 'tt31711040', extra: ['Foreign'] },
     { title: 'Pendulum', date: '2027-01-01', where: 'Wide' },
-    { title: 'Madoka Magica the Movie: Rebellion (re-release)', date: '2027-01-02', where: 'Event', imdb: 'tt2457282' },
+    { title: 'Madoka Magica the Movie: Rebellion (re-release)', date: '2027-01-02', where: 'Event', imdb: 'tt2457282', extra: ['Animated', 'Foreign'] },
+    { title: 'Faceless', date: '2027-01-06', where: 'Netflix', extra: ['Foreign'] },
+    { title: 'You Deserve Each Other', date: '2027-01-06', where: 'Prime', imdb: 'tt37498811' },
     { title: 'Cloud Girl', date: '2027-01-08', where: 'Wide' },
     { title: 'Artificial (goes wide)', date: '2027-01-08', where: 'Wide', imdb: 'tt37171180' },
     { title: 'Everybody Digs Bill Evans', date: '2027-01-08', where: 'Limited', imdb: 'tt34347792' },
@@ -1212,39 +1205,46 @@
     { title: 'River', date: '2027-01-15', where: 'Wide' },
     { title: 'Tangles', date: '2027-01-15', where: 'Limited', imdb: 'tt22183852' },
     { title: 'The Take', date: '2027-01-15', where: 'Netflix', imdb: 'tt12455636' },
-    { title: 'Madoka Magica: Walpurgisnacht Rising', date: '2027-01-16', where: 'Event', imdb: 'tt14521412' },
-    { title: 'Ringu & Ju-On: The Grudge', date: '2027-01-21', where: 'Event' },
+    { title: 'Madoka Magica: Walpurgisnacht Rising', date: '2027-01-16', where: 'Event', imdb: 'tt14521412', extra: ['Animated', 'Foreign'] },
+    { title: 'Ringu & Ju-On: The Grudge', date: '2027-01-21', where: 'Event', extra: ['Foreign'] },
     { title: 'Air Bud Returns', date: '2027-01-22', where: 'Wide' },
-    { title: 'Animal Friends', date: '2027-01-22', where: 'Wide', imdb: 'tt16911616' },
     { title: 'Lords of War', date: '2027-01-22', where: 'Wide' },
     { title: 'The Third Parent', date: '2027-01-22', where: 'Wide', imdb: 'tt8702454' },
     { title: 'Tangles (goes wide)', date: '2027-01-22', where: 'Wide', imdb: 'tt22183852' },
     { title: "Gods Don't Give Gifts (goes wide)", date: '2027-01-22', where: 'Wide', imdb: 'tt43702464' },
+    { title: 'Our Fault: London', date: '2027-01-22', where: 'Prime' },
     { title: 'Slayground', date: '2027-01-29', where: 'Wide', imdb: 'tt37360759' },
-    { title: 'Karoshi', date: '2027-01-29', where: 'Wide' },
     { title: 'The Rescue', date: '2027-01-29', where: 'Wide', imdb: 'tt35606013' },
     { title: 'Visitation', date: '2027-01-29', where: 'Wide' },
-    { title: 'Witch on the Holy Night', date: '2027-01-29', where: 'Wide', imdb: 'tt31970593' },
+    { title: 'Witch on the Holy Night', date: '2027-01-29', where: 'Wide', imdb: 'tt31970593', extra: ['Animated', 'Foreign'] },
     { title: 'Drag', date: '2027-01-29', where: 'Wide' },
     { title: 'Maserati: The Brothers', date: '2027-01-29', where: 'Wide' },
     { title: 'The Prestige (re-release)', date: '2027-01-29', where: 'Wide', imdb: 'tt0482571' },
     { title: 'Just Picture It', date: '2027-01-29', where: 'Netflix', imdb: 'tt37599356' },
     { title: 'Remain', date: '2027-02-05', where: 'Wide', imdb: 'tt35621542' },
-    { title: 'Ice Age: Boiling Point', date: '2027-02-05', where: 'Wide', imdb: 'tt34512981' },
+    { title: 'Ice Age: Boiling Point', date: '2027-02-05', where: 'Wide', imdb: 'tt34512981', extra: ['Animated'] },
     { title: 'The Comeback King', date: '2027-02-05', where: 'Wide', imdb: 'tt36593129' },
-    { title: 'Lice', date: '2027-02-05', where: 'Wide' },
+    { title: 'Karoshi', date: '2027-02-05', where: 'Wide' },
     { title: 'Wishful Thinking', date: '2027-02-10', where: 'Wide' },
     { title: "Narnia: The Magician's Nephew (IMAX run)", date: '2027-02-10', where: 'Limited', imdb: 'tt9077514' },
     { title: "Narnia: The Magician's Nephew", date: '2027-02-12', where: 'Wide', imdb: 'tt9077514' },
     { title: 'In a Violent Nature 2', date: '2027-02-12', where: 'Wide', imdb: 'tt33042320' },
     { title: "That's Her", date: '2027-02-12', where: 'Wide' },
     { title: 'Wife & Dog', date: '2027-02-12', where: 'Wide', imdb: 'tt32359344' },
+    { title: 'Untitled Angel Studios Film', date: '2027-02-12', where: 'Wide' },
+    { title: 'Babies', date: '2027-02-19', where: 'Wide', imdb: 'tt38066489' },
+    { title: 'CoComelon: The Movie', date: '2027-02-19', where: 'Wide', extra: ['Animated'] },
+    { title: 'Star Wars: A New Hope (re-release)', date: '2027-02-19', where: 'Wide', imdb: 'tt0076759' },
+    { title: 'Untitled Neon Horror Film', date: '2027-02-19', where: 'Wide' },
+    { title: 'K-Pop: The Debut', date: '2027-02-26', where: 'Wide', imdb: 'tt8992304' },
+    { title: 'Live Like That', date: '2027-02-26', where: 'Wide', imdb: 'tt38593232' },
+    { title: 'Saint Paisios', date: '2027-02-26', where: 'Wide', imdb: 'tt39326023' },
   ];
   const MV_HORIZON = 60;
   const mvLink = m => m.imdb
     ? `https://www.imdb.com/title/${m.imdb}/`
     : `https://www.imdb.com/find/?s=tt&q=${encodeURIComponent(m.title.replace(/\s*\((re-release|goes wide)\)$/, ''))}`;
-  const MV_TAG_COLORS = { 'Wide': '#a78bfa', 'Limited': '#9ca3af', 'Event': '#fbbf24', 'Netflix': '#f87171', 'Prime': '#38bdf8', 'Apple TV': '#cbd5e1', 'Max': '#818cf8', 'Disney+': '#60a5fa', 'Hulu': '#4ade80' };
+  const MV_TAG_COLORS = { 'Wide': '#a78bfa', 'Limited': '#9ca3af', 'Event': '#fbbf24', 'Netflix': '#f87171', 'Prime': '#38bdf8', 'Apple TV': '#cbd5e1', 'Max': '#818cf8', 'Disney+': '#60a5fa', 'Hulu': '#4ade80', 'Animated': '#f472b6', 'Foreign': '#2dd4bf' };
 
   const mvList = MOVIES
     .filter(m => { const d = daysUntil(m.date); return d >= 0 && d <= MV_HORIZON; })
@@ -1260,7 +1260,7 @@
       el.innerHTML = `
         <span class="mv-date">${daysUntil(m.date) === 0 ? 'Today' : new Date(m.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}</span>
         <a class="mv-title" href="${mvLink(m)}" target="_blank" rel="noopener" title="${m.title.replace(/"/g, '&quot;')}">${m.title}</a>
-        <span class="mv-tag" style="--tag-c:${MV_TAG_COLORS[m.where] || '#a78bfa'}">${m.where}</span>
+        <span class="mv-tag" style="--tag-c:${MV_TAG_COLORS[m.where] || '#a78bfa'}">${m.where}</span>${(m.extra || []).map(x => `<span class="mv-tag" style="--tag-c:${MV_TAG_COLORS[x] || '#a78bfa'}">${x}</span>`).join('')}
       `;
       mvGrid.appendChild(el);
     });
